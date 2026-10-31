@@ -1,0 +1,17 @@
+name: Stormboyz
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2009
+    sku: "50-13"
+    barcode: "5011921096176"
+  - year: 2018
+    sku: "50-13"
+    barcode: "5011921157013"
+minis: 5
+draft: true
+variants:
+  - name: Stormboyz
+    slots:
+      - count: 5
+        buildsAs: [Stormboy]
+        parts: [Slugga, Choppa, Stikkbomb]
