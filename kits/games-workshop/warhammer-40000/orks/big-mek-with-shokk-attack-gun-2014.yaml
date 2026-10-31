@@ -1,0 +1,15 @@
+name: Big Mek with Shokk Attack Gun
+aliases: [Big Mek mit Snotzogga]
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2014
+    sku: "99120103031"
+    barcode: "5011921050765"
+minis: 1
+draft: true
+variants:
+  - name: Big Mek with Shokk Attack Gun
+    slots:
+      - count: 1
+        buildsAs: [Big Mek]
+        parts: [Shokk Attack Gun]

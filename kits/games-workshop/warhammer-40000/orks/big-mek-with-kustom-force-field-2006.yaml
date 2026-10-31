@@ -1,0 +1,13 @@
+name: Big Mek with Kustom Force Field
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2006
+    sku: "99800103028"
+minis: 1
+draft: true
+variants:
+  - name: Big Mek with Kustom Force Field
+    slots:
+      - count: 1
+        buildsAs: [Big Mek]
+        parts: [Kustom Force Field]
