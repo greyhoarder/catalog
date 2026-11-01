@@ -1,0 +1,34 @@
+name: Mek Gun
+aliases: [Mek Gunz, Smasha Gun, Traktor Kannon, Bubblechukka, Kustom Mega-kannon]
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2014
+    sku: "50-26"
+    barcode: "5011921156900"
+minis: 6
+draft: true
+variants:
+  - name: Smasha Gun
+    slots:
+      - count: 1
+        buildsAs: [Smasha Gun]
+      - count: 5
+        buildsAs: [Grot Krew]
+  - name: Traktor Kannon
+    slots:
+      - count: 1
+        buildsAs: [Traktor Kannon]
+      - count: 5
+        buildsAs: [Grot Krew]
+  - name: Bubblechukka
+    slots:
+      - count: 1
+        buildsAs: [Bubblechukka]
+      - count: 5
+        buildsAs: [Grot Krew]
+  - name: Kustom Mega-kannon
+    slots:
+      - count: 1
+        buildsAs: [Kustom Mega-kannon]
+      - count: 5
+        buildsAs: [Grot Krew]

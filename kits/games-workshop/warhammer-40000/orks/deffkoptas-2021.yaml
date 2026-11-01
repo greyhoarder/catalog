@@ -1,0 +1,17 @@
+name: Deffkoptas
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2021
+    sku: "50-58"
+    barcode: "5011921163458"
+minis: 3
+draft: true
+variants:
+  - name: Deffkoptas
+    slots:
+      - count: 2
+        buildsAs: [Deffkopta]
+        parts: [Kopta Rokkits]
+      - count: 1
+        buildsAs: [Deffkopta]
+        parts: [Kustom Mega-blasta, Big Bomb]

@@ -1,0 +1,17 @@
+name: Flash Gitz
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2014
+    sku: "50-24"
+    barcode: "5011921156931"
+minis: 5
+draft: true
+variants:
+  - name: Flash Gitz
+    slots:
+      - count: 1
+        buildsAs: [Kaptin, Flash Git]
+        parts: [Snazzgun, Stikkbomb, Gitfinda Squig, Cutlass]
+      - count: 4
+        buildsAs: [Flash Git]
+        parts: [Snazzgun, Stikkbomb]
