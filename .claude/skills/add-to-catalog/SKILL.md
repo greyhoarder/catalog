@@ -115,6 +115,10 @@ Read `README.md` and `AGENTS.md` first.
      Tankbustas" with a Nob among them). For monopose, metal and resin
      kits, download the box art from a shop (Shopify's `.js` lists the
      images), enlarge it and name each mini by its body and weapon.
+   - A named helper of a character (an orderly, an oiler, a runt) is a
+     mini of its own, even if a text lists only one base; compare with
+     newer kits of the same model. Equipment that only sits on the
+     model, such as a pet on a shoulder, stays in `parts`.
    - Retailer texts sometimes mix in parts or models of other kits. A
      part or model that only one retailer names while the others do not
      is an open point, not part of the file.
