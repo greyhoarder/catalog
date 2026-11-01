@@ -1,0 +1,16 @@
+name: Warboss
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2026
+    sku: "50-84"
+    barcode: "5011921267118"
+minis: 2
+draft: true
+variants:
+  - name: Warboss
+    slots:
+      - count: 1
+        buildsAs: [Warboss]
+        parts: [Power Klaw, Big Choppa, Killsaw, Kustom Choppa, Kustom Shoota, Kombi-rokkit, Kombi-skorcha, Attack Squig]
+      - count: 1
+        buildsAs: [Ammo Runt]
