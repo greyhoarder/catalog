@@ -1,0 +1,15 @@
+name: Painboy
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2014
+    sku: "50-25"
+minis: 2
+draft: true
+variants:
+  - name: Painboy
+    slots:
+      - count: 1
+        buildsAs: [Painboy]
+        parts: [Dok's Tools, "'Urty Syringe"]
+      - count: 1
+        buildsAs: [Grot Orderly]

@@ -1,0 +1,14 @@
+name: Weirdboy
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2026
+    sku: "50-62"
+    barcode: "5011921267033"
+minis: 1
+draft: true
+variants:
+  - name: Weirdboy
+    slots:
+      - count: 1
+        buildsAs: [Weirdboy]
+        parts: [Copper Staff]
