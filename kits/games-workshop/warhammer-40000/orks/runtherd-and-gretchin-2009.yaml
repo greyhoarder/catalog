@@ -1,0 +1,21 @@
+name: Runtherd and Gretchin
+aliases: [Gretchin, Grots]
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2009
+    sku: "50-16"
+    barcode: "5011921096145"
+  - year: 2018
+    sku: "50-16"
+    barcode: "5011921156986"
+minis: 11
+draft: true
+variants:
+  - name: Runtherd and Gretchin
+    slots:
+      - count: 1
+        buildsAs: [Runtherd]
+        parts: [Grabba Stikk, Squig Hound]
+      - count: 10
+        buildsAs: [Gretchin]
+        parts: [Grot Blasta]
