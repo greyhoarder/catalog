@@ -135,7 +135,10 @@ Read `README.md` and `AGENTS.md` first.
      8th edition, add the parts its datasheet lists for the models of the
      box and name them as an open point, unless a source says the box
      lacks them. This does not apply to characters and monopose or
-     push-fit minis (see above).
+     push-fit minis (see above). For a multipart kit newer than that,
+     look for sprue photos or an unboxing review before writing `parts`
+     from a shop text, and list the parts as an open point if none is
+     found.
    - `parts` lists only things that are built onto a mini. Datasheet
      upgrades that are only a rule, with no part of their own in the
      box (extra armour, a vehicle upgrade), are left out; if unsure
