@@ -1,0 +1,44 @@
+name: Kommandos
+factions: [kill-team/orks, warhammer-40000/orks]
+releases:
+  - year: 2021
+    sku: "99120103124"
+  - year: 2024
+    sku: "102-86"
+    barcode: "5011921229055"
+  - year: 2025
+    sku: "50-70"
+    barcode: "5011921251544"
+minis: 12
+draft: true
+variants:
+  - name: Kommandos
+    slots:
+      - count: 1
+        buildsAs: [Boss Nob]
+        parts: [Slugga, Power Klaw, Big Choppa]
+      - count: 1
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa, Rokkit Launcha]
+      - count: 1
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa, Sniper Shoota]
+      - count: 1
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa, Comms Equipment]
+      - count: 1
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa, Breacher Ram]
+      - count: 1
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa, Burna]
+      - count: 1
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa, Kustom Shoota]
+      - count: 3
+        buildsAs: [Kommando]
+        parts: [Slugga, Choppa]
+      - count: 1
+        buildsAs: [Distraction Grot]
+      - count: 1
+        buildsAs: [Bomb Squig]
