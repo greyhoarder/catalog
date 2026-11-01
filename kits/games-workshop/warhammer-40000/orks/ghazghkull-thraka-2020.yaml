@@ -1,0 +1,17 @@
+name: Ghazghkull Thraka
+aliases: [Makari]
+factions: [warhammer-40000/orks]
+releases:
+  - year: 2020
+    sku: "50-29"
+    barcode: "5011921135165"
+minis: 2
+draft: true
+variants:
+  - name: Ghazghkull Thraka
+    slots:
+      - count: 1
+        buildsAs: [Ghazghkull Thraka]
+        parts: [Mork's Roar, Gork's Klaw]
+      - count: 1
+        buildsAs: [Makari]
