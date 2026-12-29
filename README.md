@@ -21,6 +21,7 @@ no rules.
 ```text
 kits/<manufacturer>/<system>/<folder>/<kit>-<year>.yaml   ← one file per kit
 factions/<system>.yaml                                    ← the armies of one game system
+paints/<manufacturer>/<range>.yaml                        ← the paints of one range
 ```
 
 - A kit's **id** is its path below `kits/` without the extension, e.g.
@@ -162,6 +163,60 @@ factions:
 - `factions` says what the manufacturer sells a kit for, not what the
   rules of a game allow.
 
+## Paints
+
+Each paint range has one file below `paints/<manufacturer>/`.
+
+```yaml
+# paints/vallejo/model-color.yaml
+name: Model Color
+brand: Vallejo
+type: opaque
+paints:
+  flat-red: { name: Flat Red, code: "70.957", hex: "#A12B28" }
+  old-gold: { name: Old Gold, code: "70.878", type: metallic, hex: "#66492B" }
+```
+
+A paint's **id** is the path of its file below `paints/` plus its key,
+e.g. `vallejo/model-color/flat-red`. Instances store these ids, so a
+released id is never renamed or removed. The key is the name in lower case
+with hyphens; if a range has the same name twice, the code is added
+(`red-71-102`).
+
+| Field | Required | Meaning |
+|-------|----------|---------|
+| `name` | yes | Name of the range |
+| `brand` | yes | Brand on the pot, e.g. `Citadel` |
+| `type` | yes | What kind of paint the range is, see below |
+| `discontinued` | no | `true` if the whole range is no longer sold |
+| `paints` | yes | The paints, as `<paint id>: {...}` |
+| `paints.*.name` | yes | Name on the pot; abbreviations from charts are written out |
+| `paints.*.code` | no | The manufacturer's product code (quoted) |
+| `paints.*.barcode` | no | EAN/GTIN from the pot, digits only (quoted) |
+| `paints.*.type` | no | Only when it differs from the range's |
+| `paints.*.hex` | no | Approximate color as `"#RRGGBB"`; left out for mediums and varnishes and when there is no source for it |
+| `paints.*.discontinued` | no | `true` if this paint is no longer sold |
+
+| Type | Meaning |
+|------|---------|
+| `opaque` | Covering paint, for base coats, layers and highlights |
+| `metallic` | Paint with metal pigment |
+| `wash` | Runs into the recesses and shades them |
+| `contrast` | Shades and colors in one coat over a light primer |
+| `ink` | Transparent, strong color for glazes and filters |
+| `dry` | Thick paint for drybrushing |
+| `texture` | Paste for bases, mud, snow and the like |
+| `effect` | Imitates something, e.g. rust, blood or slime |
+| `primer` | First coat, from a can or a bottle |
+| `varnish` | Clear protective coat |
+| `medium` | Clear additive that thins or changes a paint |
+
+- A `hex` is only a hint for the screen. For metallics it is the base tone
+  without the shine, for washes and contrast paints the full tone.
+- Colors come from the manufacturer's own charts or from sources under
+  CC0; the comment at the top of each file names them. Values from sources
+  under other licenses are not copied.
+
 ## Checks
 
 CI will check, once it exists:
@@ -171,11 +226,14 @@ CI will check, once it exists:
 - no kit lists an army twice, also not through `partOf`
   (`[space-marines, blood-angels]` is an error);
 - every id in `supersedes` and `contains` exists;
-- no released kit file was renamed, moved or deleted.
+- no released kit file was renamed, moved or deleted;
+- every paint has a known `type`, and no product code appears twice within
+  a manufacturer;
+- no released paint id was renamed or removed.
 
 ## Releases
 
-Each release bundles all kits and factions into one JSON file with a
+Each release bundles all kits, factions and paints into one JSON file with a
 format version. Greyhoarder instances check for new releases and import
 them; a release only adds new versions of changed kits and never changes a
 user's hoard.
@@ -191,5 +249,5 @@ Greyhoarder in the format above and open a pull request.
 
 The data in this repository is dedicated to the public domain under
 [CC0 1.0](LICENSE); contributions are accepted under the same terms.
-Product, faction and game names are trademarks of their owners and are
+Product, paint, faction and game names are trademarks of their owners and are
 used here only to identify the products.

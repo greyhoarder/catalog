@@ -1,0 +1,17 @@
+# Colors: those of the Base or Layer paint with the same name.
+name: Spray
+brand: Citadel
+type: primer
+paints:
+  chaos-black: { name: Chaos Black }
+  corax-white: { name: Corax White, hex: "#C3C7CA" }
+  death-guard-green: { name: Death Guard Green, hex: "#757657" }
+  grey-seer: { name: Grey Seer, hex: "#B8B9BB" }
+  leadbelcher: { name: Leadbelcher, hex: "#A6A2A1" }
+  macragge-blue: { name: Macragge Blue, hex: "#2D437C" }
+  mechanicus-standard-grey: { name: Mechanicus Standard Grey, hex: "#4C565F" }
+  mephiston-red: { name: Mephiston Red, hex: "#831B1C" }
+  munitorum-varnish: { name: Munitorum Varnish, type: varnish }
+  retributor-armour: { name: Retributor Armour, hex: "#E4B887" }
+  wraithbone: { name: Wraithbone, hex: "#D0C7B6" }
+  zandri-dust: { name: Zandri Dust, hex: "#9F8564" }

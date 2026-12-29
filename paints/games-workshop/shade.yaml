@@ -1,0 +1,29 @@
+# Colors: the 2026 Warhammer Colour chart, as measured by Paint Commons
+# (CC0).
+name: Shade
+brand: Citadel
+type: wash
+paints:
+  agrax-earthshade: { name: Agrax Earthshade, hex: "#734F38" }
+  agrax-earthshade-gloss: { name: Agrax Earthshade Gloss }
+  athonian-camoshade: { name: Athonian Camoshade, hex: "#71632F" }
+  berserker-bloodshade: { name: Berserker Bloodshade, hex: "#6A5753" }
+  biel-tan-green: { name: Biel-Tan Green, hex: "#48984E" }
+  carroburg-crimson: { name: Carroburg Crimson, hex: "#884355" }
+  casandora-yellow: { name: Casandora Yellow, hex: "#EBAA33" }
+  coelia-greenshade: { name: Coelia Greenshade, hex: "#447878" }
+  cryptek-armourshade-gloss: { name: Cryptek Armourshade Gloss }
+  drakenhof-nightshade: { name: Drakenhof Nightshade, hex: "#41545B" }
+  druchii-violet: { name: Druchii Violet, hex: "#7A4D8D" }
+  fuegan-orange: { name: Fuegan Orange }
+  kroak-green: { name: Kroak Green, hex: "#AFBE9A" }
+  mortarion-grime: { name: Mortarion Grime, hex: "#BAA576" }
+  nuln-oil: { name: Nuln Oil, hex: "#5E554E" }
+  nuln-oil-gloss: { name: Nuln Oil Gloss }
+  poxwalker: { name: Poxwalker, hex: "#4C7E69" }
+  reikland-fleshshade: { name: Reikland Fleshshade, hex: "#A66645" }
+  reikland-fleshshade-gloss: { name: Reikland Fleshshade Gloss }
+  seraphim-sepia: { name: Seraphim Sepia, hex: "#C58748" }
+  soulblight-grey: { name: Soulblight Grey, hex: "#8A8683" }
+  targor-rageshade: { name: Targor Rageshade, hex: "#6B4D48" }
+  tyran-blue: { name: Tyran Blue, hex: "#436EB3" }

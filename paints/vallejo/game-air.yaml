@@ -1,0 +1,57 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Game Air
+brand: Vallejo
+type: opaque
+paints:
+  dead-white: { name: Dead White, code: "76.001", hex: "#FFFFFF" }
+  bone-white: { name: Bone White, code: "76.034", hex: "#AF976A" }
+  pale-flesh: { name: Pale Flesh, code: "76.003", hex: "#E0A17B" }
+  rosy-flesh: { name: Rosy Flesh, code: "76.100", hex: "#E16F58" }
+  athena-skin: { name: Athena Skin, code: "76.107", hex: "#AF5343" }
+  elf-skin-tone: { name: Elf Skin Tone, code: "76.004", hex: "#D68749" }
+  barbarian-skin: { name: Barbarian Skin, code: "76.071", hex: "#7B5B37" }
+  toxic-yellow: { name: Toxic Yellow, code: "76.109", hex: "#EDC333" }
+  moon-yellow: { name: Moon Yellow, code: "76.005", hex: "#EEA200" }
+  sun-yellow: { name: Sun Yellow, code: "76.006", hex: "#F39600" }
+  gold-yellow: { name: Gold Yellow, code: "76.007", hex: "#ED6F03" }
+  orange-fire: { name: Orange Fire, code: "76.008", hex: "#E84B0F" }
+  bloody-red: { name: Bloody Red, code: "76.010", hex: "#9E1D13" }
+  scarlet-red: { name: Scarlet Red, code: "76.012", hex: "#3F120E" }
+  nocturnal-red: { name: Nocturnal Red, code: "76.111", hex: "#2C1211" }
+  squid-pink: { name: Squid Pink, code: "76.013", hex: "#B75E99" }
+  warlord-purple: { name: Warlord Purple, code: "76.014", hex: "#5D1737" }
+  lustful-purple: { name: Lustful Purple, code: "76.114", hex: "#8965A8" }
+  alien-purple: { name: Alien Purple, code: "76.076", hex: "#55407B" }
+  royal-purple: { name: Royal Purple, code: "76.016", hex: "#291D33" }
+  midnight-purple: { name: Midnight Purple, code: "76.116", hex: "#170A17" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "76.022", hex: "#232340" }
+  night-blue: { name: Night Blue, code: "76.019", hex: "#1C1A24" }
+  sunrise-blue: { name: Sunrise Blue, code: "76.118", hex: "#52B0D4" }
+  electric-blue: { name: Electric Blue, code: "76.023", hex: "#337BA4" }
+  magic-blue: { name: Magic Blue, code: "76.021", hex: "#1C3F87" }
+  imperial-blue: { name: Imperial Blue, code: "76.020", hex: "#191A2F" }
+  turquoise: { name: Turquoise, code: "76.024", hex: "#004A52" }
+  abyssal-turquoise: { name: Abyssal Turquoise, code: "76.120", hex: "#152730" }
+  ghost-green: { name: Ghost Green, code: "76.121", hex: "#54B383" }
+  jade-green: { name: Jade Green, code: "76.026", hex: "#00654C" }
+  scurvy-green: { name: Scurvy Green, code: "76.027", hex: "#183A33" }
+  bile-green: { name: Bile Green, code: "76.122", hex: "#D5D900" }
+  scorpy-green: { name: Scorpy Green, code: "76.032", hex: "#527A34" }
+  angel-green: { name: Angel Green, code: "76.123", hex: "#222C1A" }
+  dark-green: { name: Dark Green, code: "76.028", hex: "#242D22" }
+  dead-flesh: { name: Dead Flesh, code: "76.035", hex: "#A58D45" }
+  camouflage-green: { name: Camouflage Green, code: "76.031", hex: "#786A2C" }
+  desert-yellow: { name: Desert Yellow, code: "76.063", hex: "#7C5C29" }
+  earth: { name: Earth, code: "76.062", hex: "#413118" }
+  bronze-brown: { name: Bronze Brown, code: "76.036", hex: "#B06721" }
+  leather-brown: { name: Leather Brown, code: "76.040", hex: "#5E3D19" }
+  beasty-brown: { name: Beasty Brown, code: "76.043", hex: "#492D0B" }
+  parasite-brown: { name: Parasite Brown, code: "76.042", hex: "#67370D" }
+  grunge-brown: { name: Grunge Brown, code: "76.115", hex: "#633525" }
+  charred-brown: { name: Charred Brown, code: "76.045", hex: "#2D1B0F" }
+  wolf-grey: { name: Wolf Grey, code: "76.047", hex: "#A7B9BD" }
+  sombre-grey: { name: Sombre Grey, code: "76.048", hex: "#353C43" }
+  stonewall-grey: { name: Stonewall Grey, code: "76.049", hex: "#726C65" }
+  neutral-grey: { name: Neutral Grey, code: "76.050", hex: "#474747" }
+  black: { name: Black, code: "76.051", hex: "#000000" }

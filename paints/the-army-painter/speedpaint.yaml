@@ -1,0 +1,96 @@
+# Source: The Army Painter's Speedpaint 2.0 naming chart, colors sampled
+# from it. Codes: Paint Commons (CC0).
+name: Speedpaint
+brand: The Army Painter
+type: contrast
+paints:
+  speedpaint-medium: { name: Speedpaint Medium, code: "WP2000", type: medium }
+  grim-black: { name: Grim Black, code: "WP2001", hex: "#000000" }
+  gravelord-grey: { name: Gravelord Grey, code: "WP2002", hex: "#424649" }
+  holy-white: { name: Holy White, code: "WP2003", hex: "#EBECEC" }
+  crusader-skin: { name: Crusader Skin, code: "WP2004", hex: "#F6A97C" }
+  dark-wood: { name: Dark Wood, code: "WP2005", hex: "#452A0B" }
+  pallid-bone: { name: Pallid Bone, code: "WP2006", hex: "#E7D297" }
+  absolution-green: { name: Absolution Green, code: "WP2007", hex: "#0B4620" }
+  camo-cloak: { name: Camo Cloak, code: "WP2008", hex: "#557237" }
+  orc-skin: { name: Orc Skin, code: "WP2009", hex: "#188120" }
+  blood-red: { name: Blood Red, code: "WP2010", hex: "#E82E08" }
+  malignant-green: { name: Malignant Green, code: "WP2011", hex: "#CAD848" }
+  slaughter-red: { name: Slaughter Red, code: "WP2012", hex: "#9E1023" }
+  zealot-yellow: { name: Zealot Yellow, code: "WP2013", hex: "#FEC800" }
+  magic-blue: { name: Magic Blue, code: "WP2014", hex: "#007BB4" }
+  highlord-blue: { name: Highlord Blue, code: "WP2015", hex: "#005587" }
+  runic-grey: { name: Runic Grey, code: "WP2016", hex: "#537A8C" }
+  fire-giant-orange: { name: Fire Giant Orange, code: "WP2017", hex: "#F07A1A" }
+  hive-dweller-purple: { name: Hive Dweller Purple, code: "WP2018", hex: "#513372" }
+  plasmatic-bolt: { name: Plasmatic Bolt, code: "WP2019", hex: "#48B9AF" }
+  sand-golem: { name: Sand Golem, code: "WP2020", hex: "#CE9700" }
+  purple-alchemy: { name: Purple Alchemy, code: "WP2021", hex: "#AE3A6C" }
+  cloudburst-blue: { name: Cloudburst Blue, code: "WP2022", hex: "#38415A" }
+  hardened-leather: { name: Hardened Leather, code: "WP2023", hex: "#945201" }
+  battleship-grey: { name: Battleship Grey, code: "WP2024", hex: "#BACED7" }
+  ashen-stone: { name: Ashen Stone, code: "WP2025", hex: "#B6C1C5" }
+  burnt-moss: { name: Burnt Moss, code: "WP2026", hex: "#495C50" }
+  occultist-cloak: { name: Occultist Cloak, code: "WP2027", hex: "#2D2F3B" }
+  hoplite-gold: { name: Hoplite Gold, code: "WP2028", type: metallic, hex: "#9B7C01" }
+  talos-bronze: { name: Talos Bronze, code: "WP2029", type: metallic, hex: "#874B34" }
+  broadsword-silver: { name: Broadsword Silver, code: "WP2030", type: metallic, hex: "#606262" }
+  purple-swarm: { name: Purple Swarm, code: "WP2031", hex: "#623089" }
+  moody-mauve: { name: Moody Mauve, code: "WP2032", hex: "#A14D80" }
+  familiar-pink: { name: Familiar Pink, code: "WP2033", hex: "#DF2988" }
+  moonlake-coral: { name: Moonlake Coral, code: "WP2034", hex: "#A83471" }
+  periwinkle-purple: { name: Periwinkle Purple, code: "WP2035", hex: "#56539E" }
+  aged-hide: { name: Aged Hide, code: "WP2036", hex: "#DC6C4E" }
+  peachy-flesh: { name: Peachy Flesh, code: "WP2037", hex: "#F6A869" }
+  goddess-glow: { name: Goddess Glow, code: "WP2038", hex: "#9B5651" }
+  bony-matter: { name: Bony Matter, code: "WP2039", hex: "#B79572" }
+  desolate-brown: { name: Desolate Brown, code: "WP2040", hex: "#777237" }
+  shamrock-green: { name: Shamrock Green, code: "WP2041", hex: "#5AAE23" }
+  ghillie-dew: { name: Ghillie Dew, code: "WP2042", hex: "#8ABD0D" }
+  gunner-camo: { name: Gunner Camo, code: "WP2043", hex: "#2C513D" }
+  forest-sprite: { name: Forest Sprite, code: "WP2044", hex: "#69A343" }
+  algae-green: { name: Algae Green, code: "WP2045", hex: "#98AE52" }
+  caribbean-ocean: { name: Caribbean Ocean, code: "WP2046", hex: "#00ACBE" }
+  ghoul-green: { name: Ghoul Green, code: "WP2047", hex: "#3BAE65" }
+  charming-chartreuse: { name: Charming Chartreuse, code: "WP2048", hex: "#D6DC33" }
+  beowulf-blue: { name: Beowulf Blue, code: "WP2049", hex: "#003E88" }
+  royal-robes: { name: Royal Robes, code: "WP2050", hex: "#3868AE" }
+  tyrian-navy: { name: Tyrian Navy, code: "WP2051", hex: "#233F4D" }
+  tidal-wave: { name: Tidal Wave, code: "WP2052", hex: "#007ABE" }
+  raging-sea: { name: Raging Sea, code: "WP2053", hex: "#0099AA" }
+  dusk-red: { name: Dusk Red, code: "WP2054", hex: "#6F3B3B" }
+  carmine-dragon: { name: Carmine Dragon, code: "WP2055", hex: "#E82D5A" }
+  poppy-red: { name: Poppy Red, code: "WP2056", hex: "#CF4338" }
+  murder-scene: { name: Murder Scene, code: "WP2057", hex: "#6E2537" }
+  bright-red: { name: Bright Red, code: "WP2058", hex: "#EC583A" }
+  maize-yellow: { name: Maize Yellow, code: "WP2059", hex: "#FFDC00" }
+  ancient-honey: { name: Ancient Honey, code: "WP2060", hex: "#F4C202" }
+  nuclear-sunrise: { name: Nuclear Sunrise, code: "WP2061", hex: "#EF6F1A" }
+  fire-drake: { name: Fire Drake, code: "WP2062", hex: "#CB6B3E" }
+  noble-skin: { name: Noble Skin, code: "WP2063", hex: "#4B4736" }
+  warrior-skin: { name: Warrior Skin, code: "WP2064", hex: "#A57251" }
+  ruddy-fur: { name: Ruddy Fur, code: "WP2065", hex: "#A1491D" }
+  ochre-clay: { name: Ochre Clay, code: "WP2066", hex: "#B3A40A" }
+  brownish-decay: { name: Brownish Decay, code: "WP2067", hex: "#635520" }
+  satchel-brown: { name: Satchel Brown, code: "WP2068", hex: "#5C3729" }
+  golden-armour: { name: Golden Armour, code: "WP2069", type: metallic, hex: "#794C00" }
+  glittering-loot: { name: Glittering Loot, code: "WP2070", type: metallic, hex: "#8C6D00" }
+  polished-silver: { name: Polished Silver, code: "WP2071", type: metallic, hex: "#8E8E8E" }
+  enchanted-steel: { name: Enchanted Steel, code: "WP2072", type: metallic, hex: "#4F5B60" }
+  brazen-copper: { name: Brazen Copper, code: "WP2073", type: metallic, hex: "#6F4138" }
+  hoard-bronze: { name: Hoard Bronze, code: "WP2074", type: metallic, hex: "#8F7B44" }
+  aztec-gold: { name: Aztec Gold, code: "WP2075", type: metallic, hex: "#868C2C" }
+  blinding-light: { name: Blinding Light, code: "WP2076", hex: "#FFFFFF" }
+  howling-sand: { name: Howling Sand, code: "WP2077", hex: "#D1D5B7" }
+  mummified-grime: { name: Mummified Grime, code: "WP2078", hex: "#635E41" }
+  maggot-skin: { name: Maggot Skin, code: "WP2079", hex: "#CCCF60" }
+  rigor-mortis: { name: Rigor Mortis, code: "WP2080", hex: "#ADB16F" }
+  thunderbird-blue: { name: Thunderbird Blue, code: "WP2081", hex: "#61BC9D" }
+  lizardfolk-cyan: { name: Lizardfolk Cyan, code: "WP2082", hex: "#339DA3" }
+  burnished-red: { name: Burnished Red, code: "WP2083", hex: "#643A2E" }
+  pastel-yellow: { name: Pastel Yellow, code: "WP2084", hex: "#FFEA7B" }
+  pastel-salmon: { name: Pastel Salmon, code: "WP2085", hex: "#FAC89A" }
+  princess-pink: { name: Princess Pink, code: "WP2086", hex: "#EAA2B7" }
+  pastel-lavender: { name: Pastel Lavender, code: "WP2087", hex: "#D9C3DE" }
+  pastel-indigo: { name: Pastel Indigo, code: "WP2088", hex: "#9FC0E4" }
+  pastel-seafoam: { name: Pastel Seafoam, code: "WP2089", hex: "#B8DFD1" }

@@ -1,0 +1,67 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts. Hex: the middle of each gradient; 72.477 and up are Xpress Color
+# Intense.
+name: Xpress Color
+brand: Vallejo
+type: contrast
+paints:
+  templar-white: { name: Templar White, code: "72.401", hex: "#D2D5D5" }
+  dwarf-skin: { name: Dwarf Skin, code: "72.402", hex: "#74392B" }
+  imperial-yellow: { name: Imperial Yellow, code: "72.403", hex: "#F39C28" }
+  nuclear-yellow: { name: Nuclear Yellow, code: "72.404", hex: "#DA8419" }
+  martian-orange: { name: Martian Orange, code: "72.405", hex: "#C7411A" }
+  plasma-red: { name: Plasma Red, code: "72.406", hex: "#9E2722" }
+  velvet-red: { name: Velvet Red, code: "72.407", hex: "#742729" }
+  cardinal-purple: { name: Cardinal Purple, code: "72.408", hex: "#BF1B28" }
+  deep-purple: { name: Deep Purple, code: "72.409", hex: "#67293C" }
+  gloomy-violet: { name: Gloomy Violet, code: "72.410", hex: "#442E56" }
+  mystic-blue: { name: Mystic Blue, code: "72.411", hex: "#154278" }
+  storm-blue: { name: Storm Blue, code: "72.412", hex: "#323774" }
+  omega-blue: { name: Omega Blue, code: "72.413", hex: "#373253" }
+  caribbean-turquoise: { name: Caribbean Turquoise, code: "72.414", hex: "#004D58" }
+  orc-skin: { name: Orc Skin, code: "72.415", hex: "#566E30" }
+  troll-green: { name: Troll Green, code: "72.416", hex: "#005930" }
+  snake-green: { name: Snake Green, code: "72.417", hex: "#005440" }
+  lizard-green: { name: Lizard Green, code: "72.418", hex: "#213529" }
+  plague-green: { name: Plague Green, code: "72.419", hex: "#45462A" }
+  wasteland-brown: { name: Wasteland Brown, code: "72.420", hex: "#5A3C23" }
+  copper-brown: { name: Copper Brown, code: "72.421", hex: "#4C2922" }
+  space-grey: { name: Space Grey, code: "72.422", hex: "#2F575A" }
+  black-lotus: { name: Black Lotus, code: "72.423", hex: "#282120" }
+  xpress-medium: { name: Xpress Medium, code: "72.448", type: medium }
+  mummy-white: { name: Mummy White, code: "72.449", hex: "#BBA082" }
+  bag-of-bones: { name: Bag of Bones, code: "72.450", hex: "#AE8D5B" }
+  khaki-drill: { name: Khaki Drill, code: "72.451", hex: "#B5844D" }
+  rotten-flesh: { name: Rotten Flesh, code: "72.452", hex: "#756331" }
+  military-yellow: { name: Military Yellow, code: "72.453", hex: "#735027" }
+  desert-ochre: { name: Desert Ochre, code: "72.454", hex: "#895223" }
+  chameleon-orange: { name: Chameleon Orange, code: "72.455", hex: "#C05229" }
+  wicked-purple: { name: Wicked Purple, code: "72.456", hex: "#65555A" }
+  fairy-skin: { name: Fairy Skin, code: "72.457", hex: "#BB7666" }
+  demonic-skin: { name: Demonic Skin, code: "72.458", hex: "#854A49" }
+  fluid-pink: { name: Fluid Pink, code: "72.459", hex: "#AB5084" }
+  twilight-rose: { name: Twilight Rose, code: "72.460", hex: "#63394A" }
+  vampiric-purple: { name: Vampiric Purple, code: "72.461", hex: "#442753" }
+  starship-steel: { name: Starship Steel, code: "72.462", hex: "#446469" }
+  iceberg-grey: { name: Iceberg Grey, code: "72.463", hex: "#414E61" }
+  wagram-blue: { name: Wagram Blue, code: "72.464", hex: "#0A3E57" }
+  forest-green: { name: Forest Green, code: "72.465", hex: "#16582E" }
+  armor-green: { name: Armor Green, code: "72.466", hex: "#1E3B2B" }
+  camouflage-green: { name: Camouflage Green, code: "72.467", hex: "#524D30" }
+  commando-green: { name: Commando Green, code: "72.468", hex: "#32413B" }
+  landser-grey: { name: Landser Grey, code: "72.469", hex: "#48433E" }
+  zombie-flesh: { name: Zombie Flesh, code: "72.470", hex: "#755C50" }
+  tanned-skin: { name: Tanned Skin, code: "72.471", hex: "#6E392B" }
+  mahogany: { name: Mahogany, code: "72.472", hex: "#4E332D" }
+  battledress-brown: { name: Battledress Brown, code: "72.473", hex: "#514131" }
+  willow-bark: { name: Willow Bark, code: "72.474", hex: "#3F2F27" }
+  muddy-ground: { name: Muddy Ground, code: "72.475", hex: "#3D2923" }
+  greasy-black: { name: Greasy Black, code: "72.476", hex: "#3A312F" }
+  dreadnought-yellow: { name: Dreadnought Yellow, code: "72.477", hex: "#D48702" }
+  phoenix-orange: { name: Phoenix Orange, code: "72.478", hex: "#AE3812" }
+  seraph-red: { name: Seraph Red, code: "72.479", hex: "#721E12" }
+  legacy-blue: { name: Legacy Blue, code: "72.480", hex: "#2D2759" }
+  heretic-turquoise: { name: Heretic Turquoise, code: "72.481", hex: "#06504A" }
+  monastic-green: { name: Monastic Green, code: "72.482", hex: "#004835" }
+  viking-grey: { name: Viking Grey, code: "72.483", hex: "#3B4754" }
+  hospitallier-black: { name: Hospitallier Black, code: "72.484", hex: "#221E1F" }

@@ -1,0 +1,34 @@
+# Source: Vallejo catalogue 2026 (R02). It shows these products only on
+# photos, so they have no hex.
+name: Weathering FX
+brand: Vallejo
+type: effect
+paints:
+  european-splash-mud: { name: European Splash Mud, code: "73.801", type: texture }
+  russian-splash-mud: { name: Russian Splash Mud, code: "73.802", type: texture }
+  industrial-splash-mud: { name: Industrial Splash Mud, code: "73.803", type: texture }
+  light-brown-splash-mud: { name: Light Brown Splash Mud, code: "73.804", type: texture }
+  brown-splash-mud: { name: Brown Splash Mud, code: "73.805", type: texture }
+  black-splash-mud: { name: Black Splash Mud, code: "73.806", type: texture }
+  european-thick-mud: { name: European Thick Mud, code: "73.807", type: texture }
+  russian-thick-mud: { name: Russian Thick Mud, code: "73.808", type: texture }
+  industrial-thick-mud: { name: Industrial Thick Mud, code: "73.809", type: texture }
+  light-brown-thick-mud: { name: Light Brown Thick Mud, code: "73.810", type: texture }
+  brown-thick-mud: { name: Brown Thick Mud, code: "73.811", type: texture }
+  black-thick-mud: { name: Black Thick Mud, code: "73.812", type: texture }
+  oil-stains: { name: Oil Stains, code: "73.813" }
+  fuel-stains: { name: Fuel Stains, code: "73.814" }
+  engine-grime: { name: Engine Grime, code: "73.815" }
+  diesel-stains: { name: Diesel Stains, code: "73.816" }
+  petrol-spills: { name: Petrol Spills, code: "73.817" }
+  brown-engine-soot: { name: Brown Engine Soot, code: "73.818" }
+  rain-marks: { name: Rain Marks, code: "73.819" }
+  snow: { name: Snow, code: "73.820", type: texture }
+  rust-texture: { name: Rust Texture, code: "73.821", type: texture }
+  slimy-grime-dark: { name: Slimy Grime Dark, code: "73.822" }
+  slimy-grime-light: { name: Slimy Grime Light, code: "73.823" }
+  streaking-grime: { name: Streaking Grime, code: "73.824" }
+  crushed-grass: { name: Crushed Grass, code: "73.825", type: texture }
+  mud-and-grass: { name: Mud and Grass, code: "73.826", type: texture }
+  moss-and-lichen-effects: { name: Moss and Lichen Effects, code: "73.827" }
+  wet-effects: { name: Wet Effects, code: "73.828" }

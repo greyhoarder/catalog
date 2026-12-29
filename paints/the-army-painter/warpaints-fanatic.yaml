@@ -1,0 +1,222 @@
+# Source: The Army Painter's Warpaints Fanatic poster, colors sampled from
+# it. Codes: Paint Commons (CC0) and two retailers.
+name: Warpaints Fanatic
+brand: The Army Painter
+type: opaque
+paints:
+  matt-black: { name: Matt Black, code: "WP3001", hex: "#000000" }
+  deep-grey: { name: Deep Grey, code: "WP3002", hex: "#4F5366" }
+  uniform-grey: { name: Uniform Grey, code: "WP3003", hex: "#6A717D" }
+  ash-grey: { name: Ash Grey, code: "WP3004", hex: "#85888D" }
+  company-grey: { name: Company Grey, code: "WP3005", hex: "#BCBEC3" }
+  brigade-grey: { name: Brigade Grey, code: "WP3006", hex: "#D1D2D5" }
+  grey-castle: { name: Grey Castle, code: "WP3007", hex: "#939189" }
+  gargoyle-grey: { name: Gargoyle Grey, code: "WP3008", hex: "#A8A294" }
+  great-hall-grey: { name: Great Hall Grey, code: "WP3009", hex: "#BDB5A8" }
+  worn-stone: { name: Worn Stone, code: "WP3010", hex: "#C4C0B2" }
+  brainmatter-beige: { name: Brainmatter Beige, code: "WP3011", hex: "#DFDDD2" }
+  matt-white: { name: Matt White, code: "WP3012", hex: "#FFFFFF" }
+  night-sky: { name: Night Sky, code: "WP3013", hex: "#32455B" }
+  thunderous-blue: { name: Thunderous Blue, code: "WP3014", hex: "#37567A" }
+  stratos-blue: { name: Stratos Blue, code: "WP3015", hex: "#376690" }
+  wolf-grey: { name: Wolf Grey, code: "WP3016", hex: "#517AA4" }
+  runic-cobalt: { name: Runic Cobalt, code: "WP3017", hex: "#7596B4" }
+  frost-blue: { name: Frost Blue, code: "WP3018", hex: "#9BBFDE" }
+  triumphant-navy: { name: Triumphant Navy, code: "WP3019", hex: "#192D55" }
+  gothic-blue: { name: Gothic Blue, code: "WP3020", hex: "#2E4078" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "WP3021", hex: "#284E8F" }
+  alpha-blue: { name: Alpha Blue, code: "WP3022", hex: "#667FBF" }
+  baron-blue: { name: Baron Blue, code: "WP3023", hex: "#7E97CD" }
+  augur-blue: { name: Augur Blue, code: "WP3024", hex: "#ACC0E3" }
+  imperial-navy: { name: Imperial Navy, code: "WP3025", hex: "#013764" }
+  regal-blue: { name: Regal Blue, code: "WP3026", hex: "#005089" }
+  royal-blue: { name: Royal Blue, code: "WP3027", hex: "#0063B0" }
+  crystal-blue: { name: Crystal Blue, code: "WP3028", hex: "#0074BC" }
+  arctic-gem: { name: Arctic Gem, code: "WP3029", hex: "#1396D4" }
+  bright-sapphire: { name: Bright Sapphire, code: "WP3030", hex: "#87CEF2" }
+  deep-ocean-blue: { name: Deep Ocean Blue, code: "WP3031", hex: "#1E3345" }
+  abyssal-blue: { name: Abyssal Blue, code: "WP3032", hex: "#00506C" }
+  tidal-blue: { name: Tidal Blue, code: "WP3033", hex: "#016E95" }
+  phalanx-blue: { name: Phalanx Blue, code: "WP3034", hex: "#058AAF" }
+  shieldwall-blue: { name: Shieldwall Blue, code: "WP3035", hex: "#09A3CA" }
+  aegis-aqua: { name: Aegis Aqua, code: "WP3036", hex: "#3BB4D5" }
+  deep-azure: { name: Deep Azure, code: "WP3037", hex: "#006D7B" }
+  hydra-turquoise: { name: Hydra Turquoise, code: "WP3038", hex: "#109498" }
+  turquoise-siren: { name: Turquoise Siren, code: "WP3039", hex: "#28B3BB" }
+  aquamarine: { name: Aquamarine, code: "WP3040", hex: "#56C5CC" }
+  neptune-glow: { name: Neptune Glow, code: "WP3041", hex: "#78CDD5" }
+  marine-mist: { name: Marine Mist, code: "WP3042", hex: "#95D6D6" }
+  scarab-green: { name: Scarab Green, code: "WP3043", hex: "#1C3C45" }
+  temple-gate-teal: { name: Temple Gate Teal, code: "WP3044", hex: "#026054" }
+  pharaoh-guard: { name: Pharaoh Guard, code: "WP3045", hex: "#027B64" }
+  talisman-teal: { name: Talisman Teal, code: "WP3046", hex: "#15AF91" }
+  aqua-alchemy: { name: Aqua Alchemy, code: "WP3047", hex: "#33BCA3" }
+  amulet-aqua: { name: Amulet Aqua, code: "WP3048", hex: "#68C6B5" }
+  angel-green: { name: Angel Green, code: "WP3049", hex: "#1C4032" }
+  guardian-green: { name: Guardian Green, code: "WP3050", hex: "#24624A" }
+  greenskin: { name: Greenskin, code: "WP3051", hex: "#157139" }
+  eternal-hunt: { name: Eternal Hunt, code: "WP3052", hex: "#2A9B4C" }
+  wild-green: { name: Wild Green, code: "WP3053", hex: "#48B857" }
+  ferocious-green: { name: Ferocious Green, code: "WP3054", hex: "#77C478" }
+  emerald-forest: { name: Emerald Forest, code: "WP3055", hex: "#5EBB4C" }
+  leafy-green: { name: Leafy Green, code: "WP3056", hex: "#78C143" }
+  rainforest: { name: Rainforest, code: "WP3057", hex: "#8DC73F" }
+  electric-lime: { name: Electric Lime, code: "WP3058", hex: "#BCD631" }
+  vivid-volt: { name: Vivid Volt, code: "WP3059", hex: "#D0DE51" }
+  afterglow: { name: Afterglow, code: "WP3060", hex: "#E6EA8F" }
+  evergreen-fog: { name: Evergreen Fog, code: "WP3061", hex: "#3B6460" }
+  medieval-forest: { name: Medieval Forest, code: "WP3062", hex: "#457C6E" }
+  patagon-pine: { name: Patagon Pine, code: "WP3063", hex: "#639382" }
+  autumn-sage: { name: Autumn Sage, code: "WP3064", hex: "#75AC98" }
+  forest-faun: { name: Forest Faun, code: "WP3065", hex: "#A2C9AE" }
+  mossy-green: { name: Mossy Green, code: "WP3066", hex: "#B1DCC1" }
+  woodland-camo: { name: Woodland Camo, code: "WP3067", hex: "#3B4939" }
+  army-green: { name: Army Green, code: "WP3068", hex: "#495E3E" }
+  camouflage-green: { name: Camouflage Green, code: "WP3069", hex: "#5D6F4E" }
+  olive-drab: { name: Olive Drab, code: "WP3070", hex: "#6E835A" }
+  necrotic-flesh: { name: Necrotic Flesh, code: "WP3071", hex: "#9BA985" }
+  grotesque-green: { name: Grotesque Green, code: "WP3072", hex: "#B1C39E" }
+  brigandine-brown: { name: Brigandine Brown, code: "WP3073", hex: "#2A2125" }
+  bootstrap-brown: { name: Bootstrap Brown, code: "WP3074", hex: "#483032" }
+  leather-brown: { name: Leather Brown, code: "WP3075", hex: "#654238" }
+  paratrooper-tan: { name: Paratrooper Tan, code: "WP3076", hex: "#99786E" }
+  command-khaki: { name: Command Khaki, code: "WP3077", hex: "#B49389" }
+  urban-buff: { name: Urban Buff, code: "WP3078", hex: "#DCB9AB" }
+  tundra-taupe: { name: Tundra Taupe, code: "WP3079", hex: "#4D4F3F" }
+  prairie-ochre: { name: Prairie Ochre, code: "WP3080", hex: "#686344" }
+  desert-yellow: { name: Desert Yellow, code: "WP3081", hex: "#837047" }
+  wasteland-clay: { name: Wasteland Clay, code: "WP3082", hex: "#A58955" }
+  burnt-turf: { name: Burnt Turf, code: "WP3083", hex: "#BD9959" }
+  barren-dune: { name: Barren Dune, code: "WP3084", hex: "#DBBA72" }
+  dusty-skull: { name: Dusty Skull, code: "WP3085", hex: "#8A7D69" }
+  tomb-king-tan: { name: Tomb King Tan, code: "WP3086", hex: "#A49378" }
+  skeleton-bone: { name: Skeleton Bone, code: "WP3087", hex: "#C1B394" }
+  ancient-stone: { name: Ancient Stone, code: "WP3088", hex: "#CFC4A4" }
+  bony-spikes: { name: Bony Spikes, code: "WP3089", hex: "#E7D6C0" }
+  pale-sand: { name: Pale Sand, code: "WP3090", hex: "#EFE8D3" }
+  demigod-flames: { name: Demigod Flames, code: "WP3091", hex: "#D27C42" }
+  fiendish-yellow: { name: Fiendish Yellow, code: "WP3092", hex: "#E49D2F" }
+  daemonic-yellow: { name: Daemonic Yellow, code: "WP3093", hex: "#FFCE2B" }
+  warped-yellow: { name: Warped Yellow, code: "WP3094", hex: "#FFD649" }
+  space-dust: { name: Space Dust, code: "WP3095", hex: "#FFE486" }
+  ice-yellow: { name: Ice Yellow, code: "WP3096", hex: "#FFEEAE" }
+  molten-lava: { name: Molten Lava, code: "WP3097", hex: "#F05438" }
+  burning-ore: { name: Burning Ore, code: "WP3098", hex: "#F2652E" }
+  lava-orange: { name: Lava Orange, code: "WP3099", hex: "#F57E20" }
+  flickering-flame: { name: Flickering Flame, code: "WP3100", hex: "#F68C3D" }
+  glowing-inferno: { name: Glowing Inferno, code: "WP3101", hex: "#F89C3F" }
+  inner-light: { name: Inner Light, code: "WP3102", hex: "#FFCC60" }
+  resplendent-red: { name: Resplendent Red, code: "WP3103", hex: "#972A2F" }
+  angelic-red: { name: Angelic Red, code: "WP3104", hex: "#D53039" }
+  legendary-red: { name: Legendary Red, code: "WP3105", hex: "#F04C40" }
+  sacred-scarlet: { name: Sacred Scarlet, code: "WP3106", hex: "#F2644C" }
+  violent-vermillion: { name: Violent Vermillion, code: "WP3107", hex: "#F47B63" }
+  raging-rouge: { name: Raging Rouge, code: "WP3108", hex: "#F69082" }
+  oak-brown: { name: Oak Brown, code: "WP3109", hex: "#3B292D" }
+  tree-ancient: { name: Tree Ancient, code: "WP3110", hex: "#503633" }
+  dryad-brown: { name: Dryad Brown, code: "WP3111", hex: "#623933" }
+  fur-brown: { name: Fur Brown, code: "WP3112", hex: "#794646" }
+  ruddy-umber: { name: Ruddy Umber, code: "WP3113", hex: "#975B52" }
+  buffed-hide: { name: Buffed Hide, code: "WP3114", hex: "#B4776A" }
+  basilisk-red: { name: Basilisk Red, code: "WP3115", hex: "#6E283B" }
+  wyvern-fury: { name: Wyvern Fury, code: "WP3116", hex: "#9A3444" }
+  dragon-red: { name: Dragon Red, code: "WP3117", hex: "#BF2D3C" }
+  pure-red: { name: Pure Red, code: "WP3118", hex: "#CE171E" }
+  blood-chalice: { name: Blood Chalice, code: "WP3119", hex: "#D84C4F" }
+  raging-rose: { name: Raging Rose, code: "WP3120", hex: "#E86663" }
+  wicked-pink: { name: Wicked Pink, code: "WP3121", hex: "#CE0786" }
+  impish-rouge: { name: Impish Rouge, code: "WP3122", hex: "#DA58A0" }
+  pixie-pink: { name: Pixie Pink, code: "WP3123", hex: "#D871AC" }
+  weird-elixir: { name: Weird Elixir, code: "WP3124", hex: "#E193BF" }
+  pink-potion: { name: Pink Potion, code: "WP3125", hex: "#F7BAD5" }
+  doomfire-drab: { name: Doomfire Drab, code: "WP3126", hex: "#FBDAE8" }
+  terrestrial-titan: { name: Terrestrial Titan, code: "WP3127", hex: "#32324A" }
+  alien-purple: { name: Alien Purple, code: "WP3128", hex: "#6155A4" }
+  cultist-purple: { name: Cultist Purple, code: "WP3129", hex: "#6C63AC" }
+  hexed-violet: { name: Hexed Violet, code: "WP3130", hex: "#8E83BE" }
+  violet-coven: { name: Violet Coven, code: "WP3131", hex: "#AB99C9" }
+  kraken-lavender: { name: Kraken Lavender, code: "WP3132", hex: "#D6CBE5" }
+  diabolic-plum: { name: Diabolic Plum, code: "WP3133", hex: "#582F72" }
+  magecast-magenta: { name: Magecast Magenta, code: "WP3134", hex: "#72429A" }
+  warlock-magenta: { name: Warlock Magenta, code: "WP3135", hex: "#854D9E" }
+  spellbound-fuchsia: { name: Spellbound Fuchsia, code: "WP3136", hex: "#AE519F" }
+  enchanted-pink: { name: Enchanted Pink, code: "WP3137", hex: "#B66DAD" }
+  diviner-light: { name: Diviner Light, code: "WP3138", hex: "#D59FC8" }
+  mulled-berry: { name: Mulled Berry, code: "WP3139", hex: "#62354A" }
+  moldy-wine: { name: Moldy Wine, code: "WP3140", hex: "#7D3652" }
+  elder-flower: { name: Elder Flower, code: "WP3141", hex: "#A8597D" }
+  forbidden-fruit: { name: Forbidden Fruit, code: "WP3142", hex: "#CD8AA7" }
+  figgy-pink: { name: Figgy Pink, code: "WP3143", hex: "#E3AFC6" }
+  wilted-rose: { name: Wilted Rose, code: "WP3144", hex: "#ECC5D8" }
+  moonstone-skin: { name: Moonstone Skin, code: "WP3145", hex: "#C67B74" }
+  agate-skin: { name: Agate Skin, code: "WP3146", hex: "#D7877D" }
+  barbarian-flesh: { name: Barbarian Flesh, code: "WP3147", hex: "#F79B81" }
+  ruby-skin: { name: Ruby Skin, code: "WP3148", hex: "#FAB89F" }
+  opal-skin: { name: Opal Skin, code: "WP3149", hex: "#FCD3C5" }
+  pearl-skin: { name: Pearl Skin, code: "WP3150", hex: "#FDE3D9" }
+  carnelian-skin: { name: Carnelian Skin, code: "WP3151", hex: "#5E3F47" }
+  tigers-eye-skin: { name: "Tiger's Eye Skin", code: "WP3152", hex: "#914F53" }
+  topaz-skin: { name: Topaz Skin, code: "WP3153", hex: "#B45C55" }
+  jasper-skin: { name: Jasper Skin, code: "WP3154", hex: "#BB7775" }
+  tourmaline-skin: { name: Tourmaline Skin, code: "WP3155", hex: "#E39C8D" }
+  leopard-stone-skin: { name: Leopard Stone Skin, code: "WP3156", hex: "#E8B6B2" }
+  obsidian-skin: { name: Obsidian Skin, code: "WP3157", hex: "#4B4148" }
+  onyx-skin: { name: Onyx Skin, code: "WP3158", hex: "#6E5048" }
+  mocca-skin: { name: Mocca Skin, code: "WP3159", hex: "#84675C" }
+  amber-skin: { name: Amber Skin, code: "WP3160", hex: "#C3A184" }
+  dorado-skin: { name: Dorado Skin, code: "WP3161", hex: "#EEC89F" }
+  quartz-skin: { name: Quartz Skin, code: "WP3162", hex: "#F1D2B4" }
+  disgusting-slime: { name: Disgusting Slime, code: "WP3163", type: effect, hex: "#B0D23B" }
+  dry-blood: { name: Dry Blood, code: "WP3164", type: effect, hex: "#320010" }
+  true-blood: { name: True Blood, code: "WP3165", type: effect, hex: "#950827" }
+  dark-rust: { name: Dark Rust, code: "WP3166", type: effect, hex: "#341316" }
+  fresh-rust: { name: Fresh Rust, type: effect, hex: "#C5562C" }
+  verdigris: { name: Verdigris, type: effect, hex: "#65C3A3" }
+  oil-stains: { name: Oil Stains, type: effect, hex: "#282B2F" }
+  oozing-vomit: { name: Oozing Vomit, type: effect, hex: "#9C7D27" }
+  warpaints-stabilizer: { name: Warpaints Stabilizer, code: "WP3171", type: medium }
+  warpaints-retarder: { name: Warpaints Retarder, type: medium }
+  gloss-varnish: { name: Gloss Varnish, type: varnish }
+  matt-varnish: { name: Matt Varnish, type: varnish }
+  brush-on-primer: { name: Brush-On Primer, type: primer, hex: "#8B9193" }
+  plasma-coil-glow: { name: Plasma Coil Glow, hex: "#38C6F4" }
+  data-system-glow: { name: Data System Glow, hex: "#8AC766" }
+  lens-flare-glow: { name: Lens Flare Glow, hex: "#FFF45D" }
+  radiation-glow: { name: Radiation Glow, hex: "#FBB373" }
+  power-node-glow: { name: Power Node Glow, hex: "#F175AD" }
+  rough-iron: { name: Rough Iron, code: "WP3181", type: metallic, hex: "#2F261C" }
+  red-copper: { name: Red Copper, code: "WP3182", type: metallic, hex: "#6C3C3D" }
+  weapon-bronze: { name: Weapon Bronze, code: "WP3183", type: metallic, hex: "#A36009" }
+  true-copper: { name: True Copper, code: "WP3184", type: metallic, hex: "#85573B" }
+  evil-chrome: { name: Evil Chrome, code: "WP3185", type: metallic, hex: "#7A4F3B" }
+  true-brass: { name: True Brass, code: "WP3186", type: metallic, hex: "#7E786D" }
+  tainted-gold: { name: Tainted Gold, code: "WP3187", type: metallic, hex: "#605E3E" }
+  greedy-gold: { name: Greedy Gold, code: "WP3188", type: metallic, hex: "#A47320" }
+  bright-gold: { name: Bright Gold, code: "WP3189", type: metallic, hex: "#A4841D" }
+  mithril: { name: Mithril, code: "WP3190", type: metallic, hex: "#A1A3A5" }
+  shining-silver: { name: Shining Silver, code: "WP3191", type: metallic, hex: "#8E9093" }
+  plate-mail-metal: { name: Plate Mail Metal, code: "WP3192", type: metallic, hex: "#737578" }
+  gun-metal: { name: Gun Metal, code: "WP3193", type: metallic, hex: "#5C5D5F" }
+  cobalt-metal: { name: Cobalt Metal, code: "WP3194", type: metallic, hex: "#2E494C" }
+  death-metal: { name: Death Metal, code: "WP3195", type: metallic, hex: "#2E2E2F" }
+  dark-emerald: { name: Dark Emerald, code: "WP3196", type: metallic, hex: "#395024" }
+  glittering-green: { name: Glittering Green, code: "WP3197", type: metallic, hex: "#257B48" }
+  gemstone-red: { name: Gemstone Red, code: "WP3198", type: metallic, hex: "#881A1E" }
+  dark-tone: { name: Dark Tone, code: "WP3199", type: wash, hex: "#252526" }
+  strong-tone: { name: Strong Tone, code: "WP3200", type: wash, hex: "#312314" }
+  soft-tone: { name: Soft Tone, code: "WP3201", type: wash, hex: "#5C422B" }
+  light-tone: { name: Light Tone, code: "WP3202", type: wash, hex: "#845508" }
+  sepia-tone: { name: Sepia Tone, code: "WP3203", type: wash, hex: "#7B440B" }
+  rust-tone: { name: Rust Tone, code: "WP3204", type: wash, hex: "#50300E" }
+  dark-red-tone: { name: Dark Red Tone, code: "WP3205", type: wash, hex: "#37141C" }
+  red-tone: { name: Red Tone, code: "WP3206", type: wash, hex: "#5B1B26" }
+  orange-tone: { name: Orange Tone, code: "WP3207", type: wash, hex: "#7A3407" }
+  green-tone: { name: Green Tone, code: "WP3208", type: wash, hex: "#1E3D25" }
+  military-shade: { name: Military Shade, code: "WP3209", type: wash, hex: "#333916" }
+  blue-tone: { name: Blue Tone, code: "WP3210", type: wash, hex: "#163757" }
+  dark-blue-tone: { name: Dark Blue Tone, code: "WP3211", type: wash, hex: "#192638" }
+  purple-tone: { name: Purple Tone, code: "WP3212", type: wash, hex: "#382548" }
+  magenta-tone: { name: Magenta Tone, code: "WP3213", type: wash, hex: "#790045" }
+  strong-skin-shade: { name: Strong Skin Shade, code: "WP3214", type: wash, hex: "#402622" }
+  dark-skin-shade: { name: Dark Skin Shade, code: "WP3215", type: wash, hex: "#433437" }
+  wash-medium: { name: Wash Medium, code: "WP3216", type: medium }

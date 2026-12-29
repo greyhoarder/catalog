@@ -1,0 +1,32 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts. Primers without a hex are only shown on photos there.
+name: Surface Primer
+brand: Vallejo
+type: primer
+paints:
+  white-70-600: { name: White, code: "70.600", hex: "#FFFFFF" }
+  grey-70-601: { name: Grey, code: "70.601" }
+  black-70-602: { name: Black, code: "70.602", hex: "#000000" }
+  german-panzer-grey: { name: German Panzer Grey, code: "70.603" }
+  german-dark-yellow: { name: German Dark Yellow, code: "70.604" }
+  german-red-brown: { name: German Red Brown, code: "70.605" }
+  german-green-brown: { name: German Green Brown, code: "70.606" }
+  uk-bronze-green: { name: UK Bronze Green, code: "70.607" }
+  usa-olive-drab: { name: USA Olive Drab, code: "70.608" }
+  russian-green-4bo: { name: Russian Green 4BO, code: "70.609" }
+  parched-grass-late: { name: Parched Grass (Late), code: "70.610" }
+  earth-green-early: { name: Earth Green (Early), code: "70.611" }
+  nato-green: { name: NATO Green, code: "70.612" }
+  desert-tan: { name: Desert Tan, code: "70.613" }
+  idf-israeli-sand-grey-61-73: { name: IDF Israeli Sand Grey (61-73), code: "70.614" }
+  usn-light-ghost-grey: { name: USN Light Ghost Grey, code: "70.615" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "70.625", hex: "#373966" }
+  sun-yellow: { name: Sun Yellow, code: "70.629", hex: "#F6A200" }
+  steel-grey: { name: Steel Grey, code: "70.630", hex: "#7993A2" }
+  chainmail-silver: { name: Chainmail Silver, code: "70.631", hex: "#969CA2" }
+  bloody-red: { name: Bloody Red, code: "70.632", hex: "#D31D1A" }
+  white-70-640: { name: White, code: "70.640", hex: "#FFFFFF" }
+  grey-70-641: { name: Grey, code: "70.641", hex: "#C1C1C2" }
+  black-70-642: { name: Black, code: "70.642", hex: "#010202" }
+  ivory: { name: Ivory, code: "70.643", hex: "#F0EBCA" }
+  sand: { name: Sand, code: "70.644", hex: "#C0A477" }

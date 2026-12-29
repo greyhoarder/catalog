@@ -1,0 +1,25 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Metal Color
+brand: Vallejo
+type: metallic
+paints:
+  aluminium: { name: Aluminium, code: "77.701", hex: "#8B8B91" }
+  duraluminium: { name: Duraluminium, code: "77.702", hex: "#7B7981" }
+  dark-aluminium: { name: Dark Aluminium, code: "77.703", hex: "#666467" }
+  pale-burnt-metal: { name: Pale Burnt Metal, code: "77.704", hex: "#8C8D8E" }
+  white-aluminium: { name: White Aluminium, code: "77.706", hex: "#989DA7" }
+  chrome: { name: Chrome, code: "77.707", hex: "#8D8B8B" }
+  copper: { name: Copper, code: "77.710", hex: "#7B5745" }
+  magnesium: { name: Magnesium, code: "77.711", hex: "#494849" }
+  steel: { name: Steel, code: "77.712", hex: "#2D302D" }
+  jet-exhaust: { name: Jet Exhaust, code: "77.713", hex: "#1E1B17" }
+  semi-matt-aluminium: { name: Semi Matt Aluminium, code: "77.716", hex: "#A5A8B0" }
+  dull-aluminium: { name: Dull Aluminium, code: "77.717", hex: "#9F9FA6" }
+  gunmetal-grey: { name: Gunmetal Grey, code: "77.720", hex: "#272725" }
+  burnt-iron: { name: Burnt Iron, code: "77.721", hex: "#342F2E" }
+  exhaust-manifold: { name: Exhaust Manifold, code: "77.723", hex: "#2B2821" }
+  silver: { name: Silver, code: "77.724", hex: "#78777E" }
+  gold: { name: Gold, code: "77.725", hex: "#957742" }
+  gloss-black-primer: { name: Gloss Black Primer, code: "77.660", type: primer, hex: "#1B160A" }
+  gloss-metal-varnish: { name: Gloss Metal Varnish, code: "77.657", type: varnish }

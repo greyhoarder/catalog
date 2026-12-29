@@ -1,0 +1,63 @@
+# Colors: the 2026 Warhammer Colour chart, as measured by Paint Commons
+# (CC0).
+name: Base
+brand: Citadel
+type: opaque
+paints:
+  abaddon-black: { name: Abaddon Black, hex: "#111111" }
+  averland-sunset: { name: Averland Sunset, hex: "#DE8F30" }
+  balthasar-gold: { name: Balthasar Gold, type: metallic, hex: "#C59B8A" }
+  barak-nar-burgundy: { name: Barak-Nar Burgundy, hex: "#3E2230" }
+  bugmans-glow: { name: "Bugman's Glow", hex: "#935E58" }
+  caledor-sky: { name: Caledor Sky, hex: "#13598D" }
+  caliban-green: { name: Caliban Green, hex: "#2E4241" }
+  castellan-green: { name: Castellan Green, hex: "#3A4235" }
+  catachan-flesh: { name: Catachan Flesh, hex: "#493831" }
+  celestra-grey: { name: Celestra Grey, hex: "#9CABB2" }
+  corax-white: { name: Corax White, hex: "#C3C7CA" }
+  corvus-black: { name: Corvus Black, hex: "#13181E" }
+  daemonette-hide: { name: Daemonette Hide, hex: "#585067" }
+  death-guard-green: { name: Death Guard Green, hex: "#757657" }
+  death-korps-drab: { name: Death Korps Drab, hex: "#42453C" }
+  deathworld-forest: { name: Deathworld Forest, hex: "#54523B" }
+  dryad-bark: { name: Dryad Bark, hex: "#362E2C" }
+  gal-vorbak-red: { name: Gal Vorbak Red, hex: "#6A2A3A" }
+  grey-knights-steel: { name: Grey Knights Steel, type: metallic, hex: "#A8BBCB" }
+  grey-seer: { name: Grey Seer, hex: "#B8B9BB" }
+  hobgrot-hide: { name: Hobgrot Hide, hex: "#AE8E41" }
+  incubi-darkness: { name: Incubi Darkness, hex: "#1F333C" }
+  ionrach-skin: { name: Ionrach Skin, hex: "#BCBAA3" }
+  iron-hands-steel: { name: Iron Hands Steel, type: metallic, hex: "#ABA8A7" }
+  iron-warriors: { name: Iron Warriors, type: metallic, hex: "#8F8A8A" }
+  jokaero-orange: { name: Jokaero Orange, hex: "#C36A3E" }
+  kantor-blue: { name: Kantor Blue, hex: "#2A3D5B" }
+  khorne-red: { name: Khorne Red, hex: "#68262A" }
+  leadbelcher: { name: Leadbelcher, type: metallic, hex: "#A6A2A1" }
+  lupercal-green: { name: Lupercal Green, hex: "#1A4647" }
+  macragge-blue: { name: Macragge Blue, hex: "#2D437C" }
+  mechanicus-standard-grey: { name: Mechanicus Standard Grey, hex: "#4C565F" }
+  mephiston-red: { name: Mephiston Red, hex: "#831B1C" }
+  morghast-bone: { name: Morghast Bone, hex: "#B29A6C" }
+  mournfang-brown: { name: Mournfang Brown, hex: "#532E1E" }
+  naggaroth-night: { name: Naggaroth Night, hex: "#2C2340" }
+  night-lords-blue: { name: Night Lords Blue, hex: "#282F41" }
+  nocturne-green: { name: Nocturne Green, hex: "#013A31" }
+  orruk-flesh: { name: Orruk Flesh, hex: "#8F9A58" }
+  phoenician-purple: { name: Phoenician Purple, hex: "#4F486A" }
+  rakarth-flesh: { name: Rakarth Flesh, hex: "#A3928A" }
+  ratskin-flesh: { name: Ratskin Flesh, hex: "#C77859" }
+  retributor-armour: { name: Retributor Armour, type: metallic, hex: "#E4B887" }
+  rhinox-hide: { name: Rhinox Hide, hex: "#362C2A" }
+  runelord-brass: { name: Runelord Brass, type: metallic, hex: "#BDA390" }
+  screamer-pink: { name: Screamer Pink, hex: "#652536" }
+  screaming-bell: { name: Screaming Bell, type: metallic, hex: "#DDA084" }
+  steel-legion-drab: { name: Steel Legion Drab, hex: "#684F3B" }
+  stegadon-scale-green: { name: Stegadon Scale Green, hex: "#274150" }
+  the-fang: { name: The Fang, hex: "#465572" }
+  thondia-brown: { name: Thondia Brown, hex: "#473835" }
+  thousand-sons-blue: { name: Thousand Sons Blue, hex: "#006786" }
+  waaagh-flesh: { name: "Waaagh! Flesh", hex: "#3F5548" }
+  warplock-bronze: { name: Warplock Bronze, type: metallic, hex: "#8D7A72" }
+  wraithbone: { name: Wraithbone, hex: "#D0C7B6" }
+  xv-88: { name: XV-88, hex: "#8B6443" }
+  zandri-dust: { name: Zandri Dust, hex: "#9F8564" }

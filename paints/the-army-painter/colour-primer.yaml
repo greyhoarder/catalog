@@ -1,0 +1,30 @@
+# Spray cans. Source: The Army Painter's Warpaints colour match guide.
+# Colors: those of the original Warpaint with the same name, which the guide
+# calls a 100 % match.
+name: Colour Primer
+brand: The Army Painter
+type: primer
+paints:
+  matt-black: { name: Matt Black, code: "CP3001", hex: "#030404" }
+  matt-white: { name: Matt White, code: "CP3002", hex: "#FFFFFF" }
+  leather-brown: { name: Leather Brown, code: "CP3004", hex: "#7E5120" }
+  army-green: { name: Army Green, code: "CP3005", hex: "#557237" }
+  pure-red: { name: Pure Red, code: "CP3006", hex: "#CB2027" }
+  barbarian-flesh: { name: Barbarian Flesh, code: "CP3007", hex: "#E89B56" }
+  plate-mail-metal: { name: Plate Mail Metal, code: "CP3008", hex: "#929190" }
+  uniform-grey: { name: Uniform Grey, code: "CP3010", hex: "#5D686D" }
+  desert-yellow: { name: Desert Yellow, code: "CP3011", hex: "#C49F2E" }
+  skeleton-bone: { name: Skeleton Bone, code: "CP3012", hex: "#D5C99C" }
+  necrotic-flesh: { name: Necrotic Flesh, code: "CP3013", hex: "#B9C28F" }
+  greenskin: { name: Greenskin, code: "CP3014", hex: "#0E6735" }
+  daemonic-yellow: { name: Daemonic Yellow, code: "CP3015", hex: "#FBD805" }
+  fur-brown: { name: Fur Brown, code: "CP3016", hex: "#A13B22" }
+  crystal-blue: { name: Crystal Blue, code: "CP3017", hex: "#107BBD" }
+  dragon-red: { name: Dragon Red, code: "CP3018", hex: "#991C1F" }
+  alien-purple: { name: Alien Purple, code: "CP3019", hex: "#482970" }
+  angel-green: { name: Angel Green, code: "CP3020", hex: "#16361B" }
+  wolf-grey: { name: Wolf Grey, code: "CP3021", hex: "#577B8E" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "CP3022", hex: "#0C5683" }
+  goblin-green: { name: Goblin Green, code: "CP3024", hex: "#409243" }
+  gun-metal: { name: Gun Metal, code: "CP3025", hex: "#7D7C7B" }
+  chaotic-red: { name: Chaotic Red, code: "CP3026", hex: "#6D2211" }

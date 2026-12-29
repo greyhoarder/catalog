@@ -1,0 +1,65 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts. Candy colors are transparent.
+name: Premium Color
+brand: Vallejo
+type: opaque
+paints:
+  white: { name: White, code: "62.001", hex: "#F9FAF8" }
+  orange-pink: { name: Orange Pink, code: "62.002", hex: "#F6AB64" }
+  basic-yellow: { name: Basic Yellow, code: "62.003", hex: "#F9B400" }
+  orange: { name: Orange, code: "62.004", hex: "#E84B0F" }
+  bright-red: { name: Bright Red, code: "62.005", hex: "#901D1A" }
+  carmine: { name: Carmine, code: "62.006", hex: "#681212" }
+  magenta: { name: Magenta, code: "62.007", hex: "#7E224B" }
+  violet: { name: Violet, code: "62.008", hex: "#2E2142" }
+  cobalt-blue: { name: Cobalt Blue, code: "62.009", hex: "#1D2C5B" }
+  basic-blue: { name: Basic Blue, code: "62.010", hex: "#0075A3" }
+  dark-blue: { name: Dark Blue, code: "62.011", hex: "#0F1129" }
+  blue-green: { name: Blue Green, code: "62.012", hex: "#00544D" }
+  basic-green: { name: Basic Green, code: "62.013", hex: "#004828" }
+  dark-green: { name: Dark Green, code: "62.014", hex: "#062116" }
+  yellow-ochre: { name: Yellow Ochre, code: "62.015", hex: "#B0782C" }
+  dark-ochre: { name: Dark Ochre, code: "62.016", hex: "#6B3E26" }
+  raw-sienna: { name: Raw Sienna, code: "62.017", hex: "#522C20" }
+  sepia: { name: Sepia, code: "62.018", hex: "#201000" }
+  grey: { name: Grey, code: "62.019", hex: "#6A6C73" }
+  black: { name: Black, code: "62.020", hex: "#000000" }
+  fluorescent-yellow: { name: Fluorescent Yellow, code: "62.031", hex: "#DFDD00" }
+  fluorescent-golden-yellow: { name: Fluorescent Golden Yellow, code: "62.032", hex: "#F7A600" }
+  fluorescent-orange: { name: Fluorescent Orange, code: "62.033", hex: "#E74317" }
+  fluorescent-scarlet: { name: Fluorescent Scarlet, code: "62.034", hex: "#D31225" }
+  fluorescent-rose: { name: Fluorescent Rose, code: "62.035", hex: "#E83D8D" }
+  fluorescent-magenta: { name: Fluorescent Magenta, code: "62.036", hex: "#CF0A65" }
+  fluorescent-violet: { name: Fluorescent Violet, code: "62.037", hex: "#4D215B" }
+  fluorescent-blue: { name: Fluorescent Blue, code: "62.038", hex: "#0092D4" }
+  fluorescent-green: { name: Fluorescent Green, code: "62.039", hex: "#51AE31" }
+  phosphorescent: { name: Phosphorescent, code: "62.040", hex: "#E8EBE2" }
+  metallic-medium: { name: Metallic Medium, code: "62.041", type: medium }
+  metallic-yellow: { name: Metallic Yellow, code: "62.042", type: metallic, hex: "#E9AE4E" }
+  metallic-orange: { name: Metallic Orange, code: "62.043", type: metallic, hex: "#F08570" }
+  metallic-red: { name: Metallic Red, code: "62.044", type: metallic, hex: "#C7626C" }
+  metallic-violet: { name: Metallic Violet, code: "62.045", type: metallic, hex: "#7F6395" }
+  metallic-blue: { name: Metallic Blue, code: "62.046", type: metallic, hex: "#4376AD" }
+  metallic-green: { name: Metallic Green, code: "62.047", type: metallic, hex: "#62A178" }
+  silver: { name: Silver, code: "62.048", type: metallic, hex: "#C1BFBD" }
+  gold: { name: Gold, code: "62.049", type: metallic, hex: "#E5A755" }
+  copper: { name: Copper, code: "62.050", type: metallic, hex: "#BB7549" }
+  steel: { name: Steel, code: "62.051", type: metallic, hex: "#9B9BA5" }
+  gunmetal: { name: Gunmetal, code: "62.052", type: metallic, hex: "#58575B" }
+  metallic-black: { name: Metallic Black, code: "62.053", type: metallic, hex: "#3C3834" }
+  candy-yellow: { name: Candy Yellow, code: "62.071", type: ink, hex: "#F5CB00" }
+  candy-dark-yellow: { name: Candy Dark Yellow, code: "62.072", type: ink, hex: "#F6A000" }
+  candy-orange: { name: Candy Orange, code: "62.073", type: ink, hex: "#EB6808" }
+  candy-red: { name: Candy Red, code: "62.074", type: ink, hex: "#E10625" }
+  candy-magenta: { name: Candy Magenta, code: "62.075", type: ink, hex: "#CC277E" }
+  candy-racing-blue: { name: Candy Racing Blue, code: "62.076", type: ink, hex: "#005EA3" }
+  candy-racing-green: { name: Candy Racing Green, code: "62.077", type: ink, hex: "#006B49" }
+  candy-brown: { name: Candy Brown, code: "62.078", type: ink, hex: "#492C1D" }
+  candy-black: { name: Candy Black, code: "62.079", type: ink, hex: "#010000" }
+  white-primer: { name: White Primer, code: "62.061", type: primer }
+  matt-varnish: { name: Matt Varnish, code: "62.062", type: varnish }
+  satin-varnish: { name: Satin Varnish, code: "62.063", type: varnish }
+  gloss-varnish: { name: Gloss Varnish, code: "62.064", type: varnish }
+  retarder: { name: Retarder, code: "62.065", type: medium }
+  reducer: { name: Reducer, code: "62.066", type: medium }
+  clear-base: { name: Clear Base, code: "62.068", type: medium }

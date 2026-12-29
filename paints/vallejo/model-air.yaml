@@ -1,0 +1,241 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Model Air
+brand: Vallejo
+type: opaque
+paints:
+  white: { name: White, code: "71.001", hex: "#F9FAF8" }
+  medium-yellow: { name: Medium Yellow, code: "71.002", hex: "#F9B000" }
+  red-rlm23: { name: Red RLM23, code: "71.003", hex: "#C72417" }
+  blue: { name: Blue, code: "71.004", hex: "#344167" }
+  grey-blue: { name: Grey Blue, code: "71.005", hex: "#464B58" }
+  light-green-chromate: { name: Light Green Chromate, code: "71.006", hex: "#5F6844" }
+  olive-green: { name: Olive Green, code: "71.007", hex: "#363A39" }
+  pale-blue: { name: Pale Blue, code: "71.008", hex: "#759499" }
+  eau-de-nil-d-e-green: { name: "Eau de Nil \"D.E.Green\"", code: "71.009", hex: "#AAB980" }
+  interior-green: { name: Interior Green, code: "71.010", hex: "#675F41" }
+  dark-green-rlm83: { name: Dark Green RLM83, code: "71.011", hex: "#515046" }
+  dark-green: { name: Dark Green, code: "71.012", hex: "#575642" }
+  yellow-olive: { name: Yellow Olive, code: "71.013", hex: "#464743" }
+  gunship-green: { name: Gunship Green, code: "71.014", hex: "#4C5846" }
+  dark-green-rlm71: { name: Dark Green RLM71, code: "71.015", hex: "#50492F" }
+  usaf-olive-drab: { name: USAF Olive Drab, code: "71.016", hex: "#655D49" }
+  russian-green-4bo: { name: Russian Green 4BO, code: "71.017", hex: "#565444" }
+  black-green: { name: Black Green, code: "71.018", hex: "#484E50" }
+  camouflage-dark-green: { name: Camouflage Dark Green, code: "71.019", hex: "#4E504A" }
+  green-brown: { name: Green Brown, code: "71.020", hex: "#4D4C42" }
+  black-green-rlm70: { name: Black Green RLM70, code: "71.021", hex: "#444B47" }
+  light-green-rlm82: { name: Light Green RLM82, code: "71.022", hex: "#4C5140" }
+  hemp: { name: Hemp, code: "71.023", hex: "#847A5C" }
+  khaki-brown: { name: Khaki Brown, code: "71.024", hex: "#92795B" }
+  dark-yellow: { name: Dark Yellow, code: "71.025", hex: "#967A48" }
+  usa-flat-brown: { name: USA Flat Brown, code: "71.026", hex: "#896747" }
+  light-brown: { name: Light Brown, code: "71.027", hex: "#B19168" }
+  sand-yellow: { name: Sand Yellow, code: "71.028", hex: "#A38C71" }
+  dark-earth: { name: Dark Earth, code: "71.029", hex: "#615544" }
+  brown-green: { name: Brown Green, code: "71.030", hex: "#916F49" }
+  middle-stone: { name: Middle Stone, code: "71.031", hex: "#997D50" }
+  golden-brown: { name: Golden Brown, code: "71.032", hex: "#866440" }
+  yellow-ochre: { name: Yellow Ochre, code: "71.033", hex: "#D9912E" }
+  sand-brown: { name: Sand Brown, code: "71.034", hex: "#966A54" }
+  camouflage-pale-brown: { name: Camouflage Pale Brown, code: "71.035", hex: "#6F5847" }
+  mahogany: { name: Mahogany, code: "71.036", hex: "#4D3D36" }
+  mud-brown: { name: Mud Brown, code: "71.037", hex: "#8D654B" }
+  camouflage-medium-brown: { name: Camouflage Medium Brown, code: "71.038", hex: "#625041" }
+  hull-red: { name: Hull Red, code: "71.039", hex: "#473631" }
+  burnt-umber: { name: Burnt Umber, code: "71.040", hex: "#3F322B" }
+  armour-brown: { name: Armour Brown, code: "71.041", hex: "#443B38" }
+  dark-brown-rlm61: { name: Dark Brown RLM61, code: "71.042", hex: "#4A3F39" }
+  us-olive-drab: { name: US Olive Drab, code: "71.043", hex: "#5C5246" }
+  grey-rlm02: { name: Grey RLM02, code: "71.044", hex: "#767462" }
+  cement-grey: { name: Cement Grey, code: "71.045", hex: "#909482" }
+  pale-blue-grey: { name: Pale Blue Grey, code: "71.046", hex: "#969C9F" }
+  grey: { name: Grey, code: "71.047", hex: "#575A61" }
+  engine-gray: { name: Engine Gray, code: "71.048", hex: "#535B66" }
+  sea-grey: { name: Sea Grey, code: "71.049", hex: "#656971" }
+  light-gray: { name: Light Gray, code: "71.050", hex: "#8D9297" }
+  neutral-gray: { name: Neutral Gray, code: "71.051", hex: "#71787D" }
+  anthracite-grey: { name: Anthracite Grey, code: "71.052", hex: "#505254" }
+  dark-sea-gray: { name: Dark Sea Gray, code: "71.053", hex: "#51565B" }
+  dark-grey-blue: { name: Dark Grey Blue, code: "71.054", hex: "#4B4D55" }
+  black-grey-rlm66: { name: Black Grey RLM66, code: "71.055", hex: "#505556" }
+  panzer-dark-grey: { name: Panzer Dark Grey, code: "71.056", hex: "#464749" }
+  black: { name: Black, code: "71.057", hex: "#313031" }
+  aluminium-metallic: { name: Aluminium (Metallic), code: "71.062", type: metallic, hex: "#B7B8C2" }
+  silver-rlm01-metallic: { name: Silver RLM01 (Metallic), code: "71.063", type: metallic, hex: "#BAB9C6" }
+  chrome-metallic: { name: Chrome (Metallic), code: "71.064", type: metallic, hex: "#B5B4BF" }
+  steel-metallic: { name: Steel (Metallic), code: "71.065", type: metallic, hex: "#C4C5D2" }
+  gold-metallic: { name: Gold (Metallic), code: "71.066", type: metallic, hex: "#AA916C" }
+  bright-brass-metallic: { name: Bright Brass (Metallic), code: "71.067", type: metallic, hex: "#AE9D73" }
+  copper-metallic: { name: Copper (Metallic), code: "71.068", type: metallic, hex: "#9A6F5D" }
+  rust-metallic: { name: Rust (Metallic), code: "71.069", type: metallic, hex: "#8A6B5C" }
+  signal-red-metallic: { name: Signal Red (Metallic), code: "71.070", type: metallic, hex: "#D27284" }
+  arctic-blue-metallic: { name: Arctic Blue (Metallic), code: "71.071", type: metallic, hex: "#555364" }
+  gunmetal-metallic: { name: Gunmetal (Metallic), code: "71.072", type: metallic, hex: "#8E8C93" }
+  black-metallic: { name: Black (Metallic), code: "71.073", type: metallic, hex: "#7C7682" }
+  beige: { name: Beige, code: "71.074", hex: "#E6C47F" }
+  ivory: { name: Ivory, code: "71.075", hex: "#C0AE89" }
+  skin-tone: { name: Skin Tone, code: "71.076", hex: "#F8C390" }
+  wood: { name: Wood, code: "71.077", hex: "#A8733A" }
+  yellow-rlm04: { name: Yellow RLM04, code: "71.078", hex: "#E89F22" }
+  tan-earth: { name: Tan Earth, code: "71.079", hex: "#A7806C" }
+  rust: { name: Rust, code: "71.080", hex: "#75564F" }
+  ochre: { name: Ochre, code: "71.081", hex: "#796A3B" }
+  fluorescent-red: { name: Fluorescent Red, code: "71.082", hex: "#EB5F4D" }
+  orange: { name: Orange, code: "71.083", hex: "#E3481F" }
+  fire-red: { name: Fire Red, code: "71.084", hex: "#863E30" }
+  ferrari-red: { name: Ferrari Red, code: "71.085", hex: "#AE362B" }
+  light-red: { name: Light Red, code: "71.086", hex: "#E1431E" }
+  steel-blue: { name: Steel Blue, code: "71.087", hex: "#1C3F54" }
+  french-blue: { name: French Blue, code: "71.088", hex: "#2A446F" }
+  light-sea-blue: { name: Light Sea Blue, code: "71.089", hex: "#00A3D7" }
+  deep-sky: { name: Deep Sky, code: "71.090", hex: "#263955" }
+  signal-blue: { name: Signal Blue, code: "71.091", hex: "#293340" }
+  medium-olive: { name: Medium Olive, code: "71.092", hex: "#535545" }
+  nato-green: { name: NATO Green, code: "71.093", hex: "#545A4F" }
+  green-zinc-chromate: { name: Green Zinc Chromate, code: "71.094", hex: "#57613C" }
+  pale-green: { name: Pale Green, code: "71.095", hex: "#718354" }
+  olive-grey: { name: Olive Grey, code: "71.096", hex: "#616757" }
+  medium-gunship-gray: { name: Medium Gunship Gray, code: "71.097", hex: "#5C5F67" }
+  light-blue-rlm78: { name: Light Blue RLM78, code: "71.101", hex: "#809595" }
+  red-71-102: { name: Red, code: "71.102", hex: "#B22C31" }
+  grey-blue-rlm84: { name: Grey Blue RLM84, code: "71.103", hex: "#A1A39A" }
+  green-rlm62: { name: Green RLM62, code: "71.104", hex: "#5C5F45" }
+  brown-rlm26: { name: Brown RLM26, code: "71.105", hex: "#874237" }
+  ivory-rlm05: { name: Ivory RLM05, code: "71.106", hex: "#C6B36B" }
+  us-interior-yellow: { name: US Interior Yellow, code: "71.107", hex: "#CBA453" }
+  uk-azure-blue: { name: UK Azure Blue, code: "71.108", hex: "#708CAF" }
+  faded-p-r-u-blue: { name: Faded P.R.U. Blue, code: "71.109", hex: "#546E77" }
+  dark-gray: { name: Dark Gray, code: "71.110", hex: "#56595D" }
+  usaf-light-blue: { name: USAF Light Blue, code: "71.111", hex: "#556878" }
+  sand: { name: Sand, code: "71.112", hex: "#9E867B" }
+  idf-blue: { name: IDF Blue, code: "71.113", hex: "#537587" }
+  medium-gray: { name: Medium Gray, code: "71.114", hex: "#6B7E83" }
+  blue-grey: { name: Blue Grey, code: "71.115", hex: "#484B53" }
+  camouflage-grey-green: { name: Camouflage Grey Green, code: "71.116", hex: "#7D6B4F" }
+  camouflage-brown: { name: Camouflage Brown, code: "71.117", hex: "#AF8F6F" }
+  camouflage-grey: { name: Camouflage Grey, code: "71.118", hex: "#877559" }
+  white-grey: { name: White Grey, code: "71.119", hex: "#D9D7CC" }
+  dark-ghost-gray: { name: Dark Ghost Gray, code: "71.120", hex: "#8B969E" }
+  light-gull-gray: { name: Light Gull Gray, code: "71.121", hex: "#A8AAA5" }
+  us-desert-armour-686: { name: US Desert Armour 686, code: "71.122", hex: "#AE9A80" }
+  dark-grey-rlm42: { name: Dark Grey RLM42, code: "71.123", hex: "#545457" }
+  usaf-green: { name: USAF Green, code: "71.124", hex: "#4F5C5B" }
+  usaf-brown: { name: USAF Brown, code: "71.125", hex: "#8B7260" }
+  idf-iaf-green: { name: IDF/IAF Green, code: "71.126", hex: "#778770" }
+  gray-violet: { name: Gray Violet, code: "71.128", hex: "#676460" }
+  light-rust: { name: Light Rust, code: "71.129", hex: "#905F44" }
+  orange-rust: { name: Orange Rust, code: "71.130", hex: "#C76631" }
+  concrete: { name: Concrete, code: "71.131", hex: "#786F64" }
+  aged-white: { name: Aged White, code: "71.132", hex: "#E4D2B1" }
+  dirt: { name: Dirt, code: "71.133", hex: "#7B6241" }
+  ija-midouri-green: { name: IJA Midouri Green, code: "71.134", hex: "#424B3E" }
+  ija-chrome-yellow: { name: IJA Chrome Yellow, code: "71.135", hex: "#F4A700" }
+  ija-earth-brown: { name: IJA Earth Brown, code: "71.136", hex: "#7B654E" }
+  us-light-green: { name: US Light Green, code: "71.137", hex: "#696642" }
+  us-sand: { name: US Sand, code: "71.138", hex: "#968669" }
+  us-field-drab: { name: US Field Drab, code: "71.139", hex: "#6D5B43" }
+  us-desert-sand: { name: US Desert Sand, code: "71.140", hex: "#A98D7C" }
+  idf-sand-grey-73: { name: IDF Sand Grey 73, code: "71.141", hex: "#AB9E86" }
+  idf-sinai-grey-82: { name: IDF Sinai Grey 82, code: "71.142", hex: "#7B7367" }
+  uk-light-stone: { name: UK Light Stone, code: "71.143", hex: "#B39B69" }
+  sand-beige: { name: Sand Beige, code: "71.244", hex: "#B79F7D" }
+  loam-beige: { name: Loam Beige, code: "71.245", hex: "#978864" }
+  yellow-brown: { name: Yellow Brown, code: "71.246", hex: "#978569" }
+  light-olive: { name: Light Olive, code: "71.247", hex: "#69614A" }
+  brown-grey: { name: Brown Grey, code: "71.248", hex: "#676259" }
+  nato-brown: { name: NATO Brown, code: "71.249", hex: "#5E4F46" }
+  bronze-green: { name: Bronze Green, code: "71.250", hex: "#57584C" }
+  nato-black: { name: NATO Black, code: "71.251", hex: "#333133" }
+  light-blue-rlm65: { name: Light Blue RLM65, code: "71.255", hex: "#899F9B" }
+  green-rlm73: { name: Green RLM73, code: "71.256", hex: "#464D47" }
+  light-blue-rlm76: { name: Light Blue RLM76, code: "71.257", hex: "#97AAA7" }
+  grey-green-rlm74: { name: Grey Green RLM74, code: "71.258", hex: "#535551" }
+  grey-violet-rlm75: { name: Grey Violet RLM75, code: "71.259", hex: "#646566" }
+  light-grey-rlm63: { name: Light Grey RLM63, code: "71.260", hex: "#6C7063" }
+  green-rlm72: { name: Green RLM72, code: "71.263", hex: "#464641" }
+  brown-violet-rlm81: { name: Brown Violet RLM81, code: "71.264", hex: "#675C4C" }
+  olive-green-rlm80: { name: Olive Green RLM80, code: "71.265", hex: "#4B5040" }
+  dark-blue-rlm24: { name: Dark Blue RLM24, code: "71.266", hex: "#364962" }
+  light-green-rlm25: { name: Light Green RLM25, code: "71.267", hex: "#49796D" }
+  german-grey: { name: German Grey, code: "71.268", hex: "#484A44" }
+  red-71-269: { name: Red, code: "71.269", hex: "#9F3C34" }
+  off-white: { name: Off-White, code: "71.270", hex: "#E6D9BD" }
+  german-red-brown: { name: German Red Brown, code: "71.271", hex: "#674239" }
+  german-yellow-brown: { name: German Yellow Brown, code: "71.272", hex: "#856F4C" }
+  ocean-gray: { name: Ocean Gray, code: "71.273", hex: "#6C7682" }
+  aggressor-gray: { name: Aggressor Gray, code: "71.274", hex: "#7B7D82" }
+  usaf-medium-gray: { name: USAF Medium Gray, code: "71.275", hex: "#83848A" }
+  usaf-light-gray: { name: USAF Light Gray, code: "71.276", hex: "#C1C4C0" }
+  dark-gull-gray: { name: Dark Gull Gray, code: "71.277", hex: "#828282" }
+  sand-yellow-rlm79: { name: Sand Yellow RLM79, code: "71.278", hex: "#967650" }
+  insignia-white: { name: Insignia White, code: "71.279", hex: "#E2E2D4" }
+  camouflage-gray: { name: Camouflage Gray, code: "71.280", hex: "#6C6C6B" }
+  3b-russian-green: { name: "3B Russian Green", code: "71.281", hex: "#484845" }
+  6k-russian-brown: { name: "6K Russian Brown", code: "71.282", hex: "#4C4541" }
+  7k-russian-tan: { name: "7K Russian Tan", code: "71.283", hex: "#7B715C" }
+  uk-light-mud: { name: UK Light Mud, code: "71.284", hex: "#857E70" }
+  ija-dark-green: { name: IJA Dark Green, code: "71.285", hex: "#565444" }
+  ija-olive-green: { name: IJA Olive Green, code: "71.286", hex: "#50492F" }
+  ija-khaki-brown: { name: IJA Khaki Brown, code: "71.287", hex: "#6D5B43" }
+  uk-bsc-64-portland-stone: { name: UK BSC 64 Portland Stone, code: "71.288", hex: "#CBBD93" }
+  us-dark-green: { name: US Dark Green, code: "71.289", hex: "#595947" }
+  us-earth-brown: { name: US Earth Brown, code: "71.290", hex: "#5F544A" }
+  us-earth-yellow: { name: US Earth Yellow, code: "71.291", hex: "#B98E5E" }
+  us-loam: { name: US Loam, code: "71.292", hex: "#53554C" }
+  us-earth-red: { name: US Earth Red, code: "71.293", hex: "#7D6150" }
+  us-forest-green: { name: US Forest Green, code: "71.294", hex: "#555547" }
+  usn-sea-blue: { name: USN Sea Blue, code: "71.295", hex: "#44464D" }
+  usaaf-light-gray: { name: USAAF Light Gray, code: "71.296", hex: "#BDBBAD" }
+  jgsd-brown-3606: { name: JGSD Brown 3606, code: "71.297", hex: "#6A6058" }
+  m495-light-gray: { name: M495 Light Gray, code: "71.298", hex: "#9C9888" }
+  intermediate-blue: { name: Intermediate Blue, code: "71.299", hex: "#5D6A76" }
+  glossy-sea-blue: { name: Glossy Sea Blue, code: "71.300", hex: "#272D34" }
+  amt-4-camouflage-green: { name: AMT-4 Camouflage Green, code: "71.301", hex: "#675F41" }
+  sky-type-s: { name: Sky Type S, code: "71.302", hex: "#A1A48F" }
+  a-24m-camouflage-green: { name: A-24M Camouflage Green, code: "71.303", hex: "#595947" }
+  amt-11-blue-grey: { name: AMT-11 Blue Grey, code: "71.304", hex: "#5C5F67" }
+  interior-grey-green: { name: Interior Grey Green, code: "71.305", hex: "#96A28D" }
+  sky-blue: { name: Sky Blue, code: "71.306", hex: "#CBD9DA" }
+  bs-medium-sea-grey: { name: BS Medium Sea Grey, code: "71.307", hex: "#838A8C" }
+  amt-12-dark-grey: { name: AMT-12 Dark Grey, code: "71.308", hex: "#464950" }
+  dark-slate-grey: { name: Dark Slate Grey, code: "71.309", hex: "#575642" }
+  ijn-deep-dark-green: { name: IJN Deep Dark Green, code: "71.310", hex: "#374F4E" }
+  ijn-ash-grey: { name: IJN Ash Grey, code: "71.311", hex: "#8A826E" }
+  ijn-medium-grey: { name: IJN Medium Grey, code: "71.312", hex: "#9C998D" }
+  dark-mediterranean-blue: { name: Dark Mediterranean Blue, code: "71.313", hex: "#29384F" }
+  seaplane-gray: { name: Seaplane Gray, code: "71.314", hex: "#585757" }
+  tire-black: { name: Tire Black, code: "71.315", hex: "#454845" }
+  n-41-dark-olive-drab: { name: N. 41 Dark Olive Drab, code: "71.316", hex: "#50492F" }
+  aii-sv-gol-light-blue: { name: AII SV. Gol Light Blue, code: "71.317", hex: "#79C6DA" }
+  amt-7-greyish-blue: { name: AMT-7 Greyish Blue, code: "71.318", hex: "#618B9C" }
+  a-28m-greyish-blue: { name: A-28M Greyish Blue, code: "71.319", hex: "#709F98" }
+  amt-1-light-grey-brown: { name: AMT-1 Light Grey. Brown, code: "71.320", hex: "#958A7D" }
+  ija-light-grey-green: { name: IJA Light Grey Green, code: "71.321", hex: "#A4AA95" }
+  ijn-black-green: { name: IJN Black Green, code: "71.322", hex: "#424B3E" }
+  bs-dark-earth: { name: BS Dark Earth, code: "71.323", hex: "#705C43" }
+  bs-dark-green: { name: BS Dark Green, code: "71.324", hex: "#474735" }
+  ijn-dark-black-green: { name: IJN Dark Black Green, code: "71.325", hex: "#464743" }
+  ija-grey-green: { name: IJA Grey Green, code: "71.326", hex: "#BBB49C" }
+  iaf-sand: { name: IAF Sand, code: "71.327", hex: "#BBAD97" }
+  light-blue: { name: Light Blue, code: "71.328", hex: "#C4CBBE" }
+  green: { name: Green, code: "71.329", hex: "#646C62" }
+  khaki-green-n-3: { name: Khaki Green N. 3, code: "71.330", hex: "#584D43" }
+  cockpit-emerald-green-faded: { name: "Cockpit Emerald Green \"Faded\"", code: "71.331", hex: "#449785" }
+  underside-blue-faded: { name: "Underside Blue \"Faded\"", code: "71.332", hex: "#89B0C5" }
+  russian-af-blue: { name: Russian AF Blue, code: "71.333", hex: "#008EB8" }
+  flanker-light-blue: { name: Flanker Light Blue, code: "71.334", hex: "#B0C8C3" }
+  flanker-light-gray: { name: Flanker Light Gray, code: "71.335", hex: "#9AA6A0" }
+  a-14-steel-grey: { name: A-14 Steel Grey, code: "71.336", hex: "#68706E" }
+  flanker-blue: { name: Flanker Blue, code: "71.337", hex: "#8FAEB7" }
+  russian-af-grey-blue: { name: Russian AF Grey Blue, code: "71.338", hex: "#9FACAA" }
+  russian-af-grey-n-3: { name: Russian AF Grey N.3, code: "71.339", hex: "#888E8C" }
+  grey-green: { name: Grey Green, code: "71.340", hex: "#787E78" }
+  green-grey: { name: Green Grey, code: "71.341", hex: "#5A6457" }
+  russian-af-light-blue: { name: Russian AF Light Blue, code: "71.342", hex: "#A9C8C4" }
+  russian-af-grey-n-7: { name: Russian AF Grey N.7, code: "71.343", hex: "#6F97AF" }
+  russian-af-grey-protective-coat: { name: Russian AF Grey Protective Coat, code: "71.344", hex: "#B3CDD5" }
+  russian-af-grey-n-8: { name: Russian AF Grey N.8, code: "71.345", hex: "#9FB3C1" }
+  russian-af-grey-n-4: { name: Russian AF Grey N.4, code: "71.346", hex: "#ACA894" }
+  russian-af-dark-green: { name: Russian AF Dark Green, code: "71.347", hex: "#4D4838" }
+  usaf-tan: { name: USAF Tan, code: "71.348", hex: "#C0966A" }

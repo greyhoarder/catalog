@@ -1,0 +1,24 @@
+# Source: Vallejo catalogue 2026 (R02). It shows these washes only on
+# photos, so they have no hex.
+name: Wash FX
+brand: Vallejo
+type: wash
+paints:
+  white: { name: White, code: "76.501" }
+  dark-yellow: { name: Dark Yellow, code: "76.503" }
+  light-rust: { name: Light Rust, code: "76.505" }
+  rust: { name: Rust, code: "76.506" }
+  dark-rust: { name: Dark Rust, code: "76.507" }
+  dark-green: { name: Dark Green, code: "76.512" }
+  brown: { name: Brown, code: "76.513" }
+  dark-brown: { name: Dark Brown, code: "76.514" }
+  light-grey: { name: Light Grey, code: "76.515" }
+  off-grey: { name: Off-Grey, code: "76.516" }
+  dark-grey: { name: Dark Grey, code: "76.517" }
+  black: { name: Black, code: "76.518" }
+  olive-green: { name: Olive Green, code: "76.519" }
+  dark-khaki-green: { name: Dark Khaki Green, code: "76.520" }
+  oiled-earth: { name: Oiled Earth, code: "76.521" }
+  desert-dust: { name: Desert Dust, code: "76.522" }
+  european-dust: { name: European Dust, code: "76.523" }
+  blue-grey: { name: Blue Grey, code: "76.524" }

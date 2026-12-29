@@ -1,0 +1,14 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Liquid Metal
+brand: Vallejo
+type: metallic
+paints:
+  silver: { name: Silver, code: "70.790", hex: "#D9DEE2" }
+  gold: { name: Gold, code: "70.791", hex: "#B4A088" }
+  old-gold: { name: Old Gold, code: "70.792", hex: "#C6B31C" }
+  rich-gold: { name: Rich Gold, code: "70.793", hex: "#AC8427" }
+  red-gold: { name: Red Gold, code: "70.794", hex: "#CB9011" }
+  green-gold: { name: Green Gold, code: "70.795", hex: "#8E7528" }
+  white-gold: { name: White Gold, code: "70.796", hex: "#DFE0E2" }
+  copper: { name: Copper, code: "70.797", hex: "#9D4523" }

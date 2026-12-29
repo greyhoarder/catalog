@@ -1,0 +1,30 @@
+# Colors: the 2026 Warhammer Colour chart, as measured by Paint Commons
+# (CC0).
+name: Technical
+brand: Citadel
+type: effect
+paints:
+  agrellan-badland: { name: Agrellan Badland, type: texture, hex: "#A8927B" }
+  agrellan-earth: { name: Agrellan Earth, type: texture, hex: "#775C47" }
+  ardcoat: { name: "'Ardcoat", type: varnish }
+  armageddon-dunes: { name: Armageddon Dunes, type: texture }
+  armageddon-dust: { name: Armageddon Dust, type: texture, hex: "#93784D" }
+  astrogranite: { name: Astrogranite, type: texture, hex: "#45565B" }
+  astrogranite-debris: { name: Astrogranite Debris, type: texture }
+  blood-for-the-blood-god: { name: Blood for the Blood God, hex: "#8D1A1F" }
+  contrast-medium: { name: Contrast Medium, type: medium }
+  lahmian-medium: { name: Lahmian Medium, type: medium }
+  martian-ironcrust: { name: Martian Ironcrust, type: texture, hex: "#8E403C" }
+  martian-ironearth: { name: Martian Ironearth, type: texture, hex: "#79382F" }
+  mordant-earth: { name: Mordant Earth, type: texture, hex: "#090905" }
+  nihilakh-oxide: { name: Nihilakh Oxide, hex: "#529493" }
+  nurgles-rot: { name: "Nurgle's Rot", hex: "#878433" }
+  soulstone-blue: { name: Soulstone Blue, hex: "#1A5889" }
+  spiritstone-red: { name: Spiritstone Red, hex: "#C62B20" }
+  stirland-battlemire: { name: Stirland Battlemire, type: texture }
+  stirland-mud: { name: Stirland Mud, type: texture, hex: "#443A39" }
+  stormshield: { name: Stormshield, type: varnish }
+  tesseract-glow: { name: Tesseract Glow, hex: "#9FCC3B" }
+  typhus-corrosion: { name: Typhus Corrosion, hex: "#3D3834" }
+  valhallan-blizzard: { name: Valhallan Blizzard, type: texture, hex: "#EAE6E5" }
+  waystone-green: { name: Waystone Green, hex: "#00775B" }

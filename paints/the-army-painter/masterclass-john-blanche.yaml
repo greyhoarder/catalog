@@ -1,0 +1,46 @@
+# Source: The Army Painter's Masterclass page, colors measured by Paint
+# Commons (CC0).
+name: Masterclass John Blanche
+brand: The Army Painter
+type: opaque
+paints:
+  the-darkness: { name: The Darkness, code: "WP4000", hex: "#21242C" }
+  ivory-white: { name: Ivory White, code: "WP4001", hex: "#F6E3BE" }
+  ironclad-grey: { name: Ironclad Grey, code: "WP4002", hex: "#333438" }
+  moonbeam-yellow: { name: Moonbeam Yellow, code: "WP4003", hex: "#F0B71D" }
+  blighted-green: { name: Blighted Green, code: "WP4004", hex: "#1E2B2E" }
+  banshee-brown: { name: Banshee Brown, code: "WP4005", hex: "#342B27" }
+  bloodmoon-red: { name: Bloodmoon Red, code: "WP4006", type: contrast, hex: "#C6302F" }
+  warm-skin-shade: { name: Warm Skin Shade, code: "WP4007", type: wash, hex: "#73563C" }
+  grimdark-shadow: { name: Grimdark Shadow, code: "WP4008", type: wash, hex: "#3F4039" }
+  emperor-gold: { name: Emperor Gold, code: "WP4009", type: metallic, hex: "#4D3B22" }
+  fiery-vermilion: { name: Fiery Vermilion, code: "WP4010", hex: "#B21B13" }
+  sunburst-ochre: { name: Sunburst Ochre, code: "WP4011", hex: "#714629" }
+  midnight-olive: { name: Midnight Olive, code: "WP4012", hex: "#32352D" }
+  tainted-garden: { name: Tainted Garden, code: "WP4013", hex: "#3E3F2A" }
+  blanched-berry: { name: Blanched Berry, code: "WP4014", hex: "#38242D" }
+  ruddy-terra: { name: Ruddy Terra, code: "WP4015", hex: "#82433B" }
+  turnbull-turquoise: { name: Turnbull Turquoise, code: "WP4016", type: contrast, hex: "#3A4B53" }
+  voodoo-shade: { name: Voodoo Shade, code: "WP4017", type: wash, hex: "#51422B" }
+  grim-rust: { name: Grim Rust, code: "WP4018", type: effect, hex: "#3B230D" }
+  heavy-metal: { name: Heavy Metal, code: "WP4019", type: metallic, hex: "#3C3C3B" }
+  frostveil: { name: Frostveil, code: "WP4103", hex: "#1A5698" }
+  iceborn: { name: Iceborn, code: "WP4104", hex: "#F3E0F4" }
+  moonpetal: { name: Moonpetal, code: "WP4105", hex: "#AB5E76" }
+  ashroot: { name: Ashroot, code: "WP4106", hex: "#56453F" }
+  shadow-thorn: { name: Shadow Thorn, code: "WP4107", hex: "#1D425F" }
+  bramble-grove: { name: Bramble Grove, code: "WP4108", hex: "#617879" }
+  dewpath: { name: Dewpath, code: "WP4109", hex: "#4D8385" }
+  skyshard: { name: Skyshard, code: "WP4110", hex: "#DFEDEB" }
+  pine-hollow-shade: { name: Pine Hollow Shade, code: "WP4111", type: wash, hex: "#335554" }
+  nightroot-shade: { name: Nightroot Shade, code: "WP4112", type: wash, hex: "#423A4D" }
+  emberveil: { name: Emberveil, code: "WP4113", hex: "#C8341B" }
+  hearthborn: { name: Hearthborn, code: "WP4114", hex: "#EABB8B" }
+  sunpetal: { name: Sunpetal, code: "WP4115", hex: "#F9DE33" }
+  umberroot: { name: Umberroot, code: "WP4116", hex: "#56332A" }
+  blood-thorn: { name: Blood Thorn, code: "WP4117", hex: "#9E1E3E" }
+  thicket-grove: { name: Thicket Grove, code: "WP4118", hex: "#6F6D40" }
+  rootpath: { name: Rootpath, code: "WP4119", hex: "#605031" }
+  gladeshard: { name: Gladeshard, code: "WP4120", hex: "#93B931" }
+  grove-hollow-shade: { name: Grove Hollow Shade, code: "WP4121", type: wash, hex: "#394531" }
+  vineroot-shade: { name: Vineroot Shade, code: "WP4122", type: wash, hex: "#3D1E1B" }

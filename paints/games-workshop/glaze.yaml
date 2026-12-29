@@ -1,0 +1,10 @@
+# Older range, not in the 2026 Warhammer Colour chart. No free color source
+# found.
+name: Glaze
+brand: Citadel
+type: ink
+paints:
+  bloodletter: { name: Bloodletter }
+  guilliman-blue: { name: Guilliman Blue }
+  lamenters-yellow: { name: Lamenters Yellow }
+  waywatcher-green: { name: Waywatcher Green }

@@ -1,0 +1,103 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Game Color
+brand: Vallejo
+type: opaque
+paints:
+  dead-white: { name: Dead White, code: "72.001", hex: "#FFFFFF" }
+  off-white: { name: Off-White, code: "72.101", hex: "#FFEFB7" }
+  elfi-c-flesh: { name: Elfi c Flesh, code: "72.098", hex: "#F0D5A2" }
+  bone-white: { name: Bone White, code: "72.034", hex: "#B39A6D" }
+  pale-flesh: { name: Pale Flesh, code: "72.003", hex: "#CE997A" }
+  rosy-flesh: { name: Rosy Flesh, code: "72.100", hex: "#E17161" }
+  athena-skin: { name: Athena Skin, code: "72.107", hex: "#B36254" }
+  succubus-skin: { name: Succubus Skin, code: "72.108", hex: "#73413A" }
+  skin-tone: { name: Skin Tone, code: "72.099", hex: "#E3AB84" }
+  elf-skin-tone: { name: Elf Skin Tone, code: "72.004", hex: "#C37D51" }
+  barbarian-skin: { name: Barbarian Skin, code: "72.071", hex: "#77593F" }
+  toxic-yellow: { name: Toxic Yellow, code: "72.109", hex: "#E2C339" }
+  moon-yellow: { name: Moon Yellow, code: "72.005", hex: "#EEB700" }
+  sun-yellow: { name: Sun Yellow, code: "72.006", hex: "#F39405" }
+  gold-yellow: { name: Gold Yellow, code: "72.007", hex: "#E67711" }
+  scrofulous-brown: { name: Scrofulous Brown, code: "72.038", hex: "#A85E16" }
+  sunset-orange: { name: Sunset Orange, code: "72.110", hex: "#F08231" }
+  orange-fire: { name: Orange Fire, code: "72.008", hex: "#E9531D" }
+  hot-orange: { name: Hot Orange, code: "72.009", hex: "#D7311D" }
+  scarlet-blood: { name: Scarlet Blood, code: "72.106", hex: "#AB1F1C" }
+  bloody-red: { name: Bloody Red, code: "72.010", hex: "#D31D1A" }
+  scarlet-red: { name: Scarlet Red, code: "72.012", hex: "#571A21" }
+  gory-red: { name: Gory Red, code: "72.011", hex: "#611715" }
+  nocturnal-red: { name: Nocturnal Red, code: "72.111", hex: "#541C22" }
+  evil-red: { name: Evil Red, code: "72.112", hex: "#451E25" }
+  squid-pink: { name: Squid Pink, code: "72.013", hex: "#CA6F9E" }
+  warlord-purple: { name: Warlord Purple, code: "72.014", hex: "#7D223E" }
+  deep-magenta: { name: Deep Magenta, code: "72.113", hex: "#4A1B2E" }
+  lustful-purple: { name: Lustful Purple, code: "72.114", hex: "#7D5F92" }
+  alien-purple: { name: Alien Purple, code: "72.076", hex: "#53407B" }
+  hexed-lichen: { name: Hexed Lichen, code: "72.015", hex: "#341938" }
+  royal-purple: { name: Royal Purple, code: "72.016", hex: "#24182F" }
+  midnight-purple: { name: Midnight Purple, code: "72.116", hex: "#241431" }
+  elfi-c-blue: { name: Elfi c Blue, code: "72.117", hex: "#3D5474" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "72.022", hex: "#1A224A" }
+  night-blue: { name: Night Blue, code: "72.019", hex: "#0F0E1C" }
+  sunrise-blue: { name: Sunrise Blue, code: "72.118", hex: "#5FB8E0" }
+  electric-blue: { name: Electric Blue, code: "72.023", hex: "#006C87" }
+  magic-blue: { name: Magic Blue, code: "72.021", hex: "#133C7D" }
+  imperial-blue: { name: Imperial Blue, code: "72.020", hex: "#122032" }
+  verdigris: { name: Verdigris, code: "72.096", hex: "#86C7A9" }
+  aquamarine: { name: Aquamarine, code: "72.119", hex: "#007B74" }
+  turquoise: { name: Turquoise, code: "72.024", hex: "#004145" }
+  abyssal-turquoise: { name: Abyssal Turquoise, code: "72.120", hex: "#122332" }
+  ghost-green: { name: Ghost Green, code: "72.121", hex: "#5BB788" }
+  foul-green: { name: Foul Green, code: "72.025", hex: "#146D52" }
+  jade-green: { name: Jade Green, code: "72.026", hex: "#004837" }
+  scurvy-green: { name: Scurvy Green, code: "72.027", hex: "#003425" }
+  bile-green: { name: Bile Green, code: "72.122", hex: "#D5D900" }
+  scorpy-green: { name: Scorpy Green, code: "72.032", hex: "#417A33" }
+  goblin-green: { name: Goblin Green, code: "72.030", hex: "#434F29" }
+  sick-green: { name: Sick Green, code: "72.029", hex: "#3B5A33" }
+  angel-green: { name: Angel Green, code: "72.123", hex: "#233721" }
+  dark-green: { name: Dark Green, code: "72.028", hex: "#112317" }
+  dead-flesh: { name: Dead Flesh, code: "72.035", hex: "#937F3A" }
+  camouflage-green: { name: Camouflage Green, code: "72.031", hex: "#6E6128" }
+  dirty-grey: { name: Dirty Grey, code: "72.145", hex: "#493D20" }
+  cayman-green: { name: Cayman Green, code: "72.067", hex: "#40391A" }
+  khaki: { name: Khaki, code: "72.061", hex: "#776246" }
+  desert-yellow: { name: Desert Yellow, code: "72.063", hex: "#7B5B2B" }
+  earth: { name: Earth, code: "72.062", hex: "#553D24" }
+  bronze-brown: { name: Bronze Brown, code: "72.036", hex: "#985A1B" }
+  plague-brown: { name: Plague Brown, code: "72.039", hex: "#8E5D24" }
+  leather-brown: { name: Leather Brown, code: "72.040", hex: "#4E3412" }
+  beasty-brown: { name: Beasty Brown, code: "72.043", hex: "#55371C" }
+  parasite-brown: { name: Parasite Brown, code: "72.042", hex: "#6F3B19" }
+  grunge-brown: { name: Grunge Brown, code: "72.115", hex: "#69361B" }
+  gorgon-brown: { name: Gorgon Brown, code: "72.124", hex: "#3D2216" }
+  tan: { name: Tan, code: "72.066", hex: "#7D4B3E" }
+  dark-flesh-tone: { name: Dark Flesh Tone, code: "72.044", hex: "#401F14" }
+  charred-brown: { name: Charred Brown, code: "72.045", hex: "#271A14" }
+  wolf-grey: { name: Wolf Grey, code: "72.047", hex: "#95B4BB" }
+  glacier-blue: { name: Glacier Blue, code: "72.095", hex: "#B7CFEB" }
+  steel-grey: { name: Steel Grey, code: "72.102", hex: "#495962" }
+  sombre-grey: { name: Sombre Grey, code: "72.048", hex: "#373E45" }
+  warm-grey: { name: Warm Grey, code: "72.148", hex: "#7F645E" }
+  stonewall-grey: { name: Stonewall Grey, code: "72.049", hex: "#615D5B" }
+  neutral-grey: { name: Neutral Grey, code: "72.050", hex: "#474743" }
+  charcoal: { name: Charcoal, code: "72.155", hex: "#18170E" }
+  black: { name: Black, code: "72.051", hex: "#000000" }
+  fluorescent-yellow: { name: Fluorescent Yellow, code: "72.103", hex: "#FAEA3D" }
+  fluorescent-orange: { name: Fluorescent Orange, code: "72.156", hex: "#E63A11" }
+  fluorescent-red: { name: Fluorescent Red, code: "72.157", hex: "#E32D3E" }
+  fluorescent-magenta: { name: Fluorescent Magenta, code: "72.158", hex: "#E8338A" }
+  fluorescent-violet: { name: Fluorescent Violet, code: "72.159", hex: "#6D2579" }
+  fluorescent-blue: { name: Fluorescent Blue, code: "72.160", hex: "#0079B8" }
+  fluorescent-green: { name: Fluorescent Green, code: "72.104", hex: "#5AB030" }
+  fluorescent-cold-green: { name: Fluorescent Cold Green, code: "72.161", hex: "#005F4D" }
+  silver: { name: Silver, code: "72.052", type: metallic, hex: "#B3B9BA" }
+  chainmail: { name: Chainmail, code: "72.053", type: metallic, hex: "#969CA2" }
+  dark-gunmetal: { name: Dark Gunmetal, code: "72.054", type: metallic, hex: "#6E6F74" }
+  polished-gold: { name: Polished Gold, code: "72.055", type: metallic, hex: "#E6B721" }
+  glorious-gold: { name: Glorious Gold, code: "72.056", type: metallic, hex: "#D48626" }
+  bright-bronze: { name: Bright Bronze, code: "72.057", type: metallic, hex: "#A45B0C" }
+  brassy-brass: { name: Brassy Brass, code: "72.058", type: metallic, hex: "#AC643A" }
+  hammered-copper: { name: Hammered Copper, code: "72.059", type: metallic, hex: "#754C32" }
+  tinny-tin: { name: Tinny Tin, code: "72.060", type: metallic, hex: "#532E17" }

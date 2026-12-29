@@ -1,0 +1,40 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts. Spray cans.
+name: Hobby Paint
+brand: Vallejo
+type: primer
+paints:
+  panzer-yellow: { name: Panzer Yellow, code: "28.001", hex: "#94864E" }
+  panzer-grey: { name: Panzer Grey, code: "28.002", hex: "#4B4C50" }
+  russian-green-4bo: { name: Russian Green 4BO, code: "28.003", hex: "#575546" }
+  uk-bronze-green: { name: UK Bronze Green, code: "28.004", hex: "#545554" }
+  us-olive-drab: { name: US Olive Drab, code: "28.005", hex: "#635B4C" }
+  german-field-grey: { name: German Field Grey, code: "28.006", hex: "#62615A" }
+  russian-uniform: { name: Russian Uniform, code: "28.007", hex: "#6B6552" }
+  english-uniform: { name: English Uniform, code: "28.008", hex: "#745E43" }
+  us-khaki: { name: US Khaki, code: "28.009", hex: "#86795F" }
+  white: { name: White, code: "28.010", hex: "#F4F2F1" }
+  grey: { name: Grey, code: "28.011", hex: "#C5C5CA" }
+  black: { name: Black, code: "28.012", hex: "#020000" }
+  bone-white: { name: Bone White, code: "28.013", hex: "#D3BE98" }
+  leather-brown: { name: Leather Brown, code: "28.014", hex: "#87653D" }
+  desert-yellow: { name: Desert Yellow, code: "28.015", hex: "#9D7D4A" }
+  scarlet-red: { name: Scarlet Red, code: "28.016", hex: "#AA3936" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "28.017", hex: "#4E5A91" }
+  sun-yellow: { name: Sun Yellow, code: "28.018", hex: "#F49D00" }
+  beasty-brown: { name: Beasty Brown, code: "28.019", hex: "#795941" }
+  wolf-grey: { name: Wolf Grey, code: "28.020", hex: "#B1C0D0" }
+  silver: { name: Silver, code: "28.021", hex: "#A6ABB2" }
+  dead-flesh: { name: Dead Flesh, code: "28.022", hex: "#B4A16F" }
+  bloody-red: { name: Bloody Red, code: "28.023", hex: "#BF1E33" }
+  pale-flesh: { name: Pale Flesh, code: "28.024", hex: "#ECBDAA" }
+  alien-purple: { name: Alien Purple, code: "28.025", hex: "#7061A8" }
+  dark-green: { name: Dark Green, code: "28.026", hex: "#3C463F" }
+  goblin-green: { name: Goblin Green, code: "28.027", hex: "#6C7345" }
+  sick-green: { name: Sick Green, code: "28.028", hex: "#4F7055" }
+  gory-red: { name: Gory Red, code: "28.029", hex: "#793D3E" }
+  magic-blue: { name: Magic Blue, code: "28.030", hex: "#1A6DB5" }
+  gunmetal: { name: Gunmetal, code: "28.031", hex: "#67656B" }
+  gloss-varnish: { name: Gloss Varnish, code: "28.530", type: varnish }
+  matt-varnish: { name: Matt Varnish, code: "28.531", type: varnish }
+  satin-varnish: { name: Satin Varnish, code: "28.532", type: varnish }

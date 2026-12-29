@@ -1,0 +1,99 @@
+# Colors: the 2026 Warhammer Colour chart, as measured by Paint Commons
+# (CC0).
+name: Layer
+brand: Citadel
+type: opaque
+paints:
+  administratum-grey: { name: Administratum Grey, hex: "#93979A" }
+  ahriman-blue: { name: Ahriman Blue, hex: "#007886" }
+  alaitoc-blue: { name: Alaitoc Blue, hex: "#2E679E" }
+  altdorf-guard-blue: { name: Altdorf Guard Blue, hex: "#1B5086" }
+  auric-armour-gold: { name: Auric Armour Gold, type: metallic, hex: "#E3BA86" }
+  baharroth-blue: { name: Baharroth Blue, hex: "#00B6B9" }
+  balor-brown: { name: Balor Brown, hex: "#9E722B" }
+  baneblade-brown: { name: Baneblade Brown, hex: "#756858" }
+  bestigor-flesh: { name: Bestigor Flesh, hex: "#F9A976" }
+  bloodreaver-flesh: { name: Bloodreaver Flesh, hex: "#4E2627" }
+  blue-horror: { name: Blue Horror, hex: "#AACDE0" }
+  brass-scorpion: { name: Brass Scorpion, type: metallic, hex: "#BA8D6C" }
+  cadian-fleshtone: { name: Cadian Fleshtone, hex: "#CA8F71" }
+  calgar-blue: { name: Calgar Blue, hex: "#4779AA" }
+  canoptek-alloy: { name: Canoptek Alloy, type: metallic, hex: "#C3B8B2" }
+  castellax-bronze: { name: Castellax Bronze, type: metallic, hex: "#846758" }
+  dark-reaper: { name: Dark Reaper, hex: "#35484F" }
+  dawnstone: { name: Dawnstone, hex: "#717574" }
+  deathclaw-brown: { name: Deathclaw Brown, hex: "#A86838" }
+  dechala-lilac: { name: Dechala Lilac, hex: "#A492C6" }
+  deepkin-flesh: { name: Deepkin Flesh, hex: "#CDD0C7" }
+  doombull-brown: { name: Doombull Brown, hex: "#5F2519" }
+  dorn-yellow: { name: Dorn Yellow, hex: "#F7DF7B" }
+  elysian-green: { name: Elysian Green, hex: "#707138" }
+  emperors-children: { name: "Emperor's Children", hex: "#D76998" }
+  eshin-grey: { name: Eshin Grey, hex: "#3A4149" }
+  evil-sunz-scarlet: { name: Evil Sunz Scarlet, hex: "#C12529" }
+  fenrisian-grey: { name: Fenrisian Grey, hex: "#7CA4BE" }
+  fire-dragon-bright: { name: Fire Dragon Bright, hex: "#F88840" }
+  flash-gitz-yellow: { name: Flash Gitz Yellow, hex: "#FBB12E" }
+  flayed-one-flesh: { name: Flayed One Flesh, hex: "#D5BC93" }
+  fulgrim-pink: { name: Fulgrim Pink, hex: "#EAB5D3" }
+  fulgurite-copper: { name: Fulgurite Copper, type: metallic, hex: "#E2BA90" }
+  gauss-blaster-green: { name: Gauss Blaster Green, hex: "#89D0C0" }
+  gehennas-gold: { name: "Gehenna's Gold", type: metallic, hex: "#D69E76" }
+  genestealer-purple: { name: Genestealer Purple, hex: "#8157A3" }
+  gorthor-brown: { name: Gorthor Brown, hex: "#725B55" }
+  hashut-copper: { name: Hashut Copper, type: metallic, hex: "#C39B7E" }
+  hoeth-blue: { name: Hoeth Blue, hex: "#4784BA" }
+  ironbreaker: { name: Ironbreaker, type: metallic, hex: "#BCBBB7" }
+  kabalite-green: { name: Kabalite Green, hex: "#086258" }
+  kakophoni-purple: { name: Kakophoni Purple, hex: "#A871A8" }
+  karak-stone: { name: Karak Stone, hex: "#9A8C72" }
+  kislev-flesh: { name: Kislev Flesh, hex: "#E6A98C" }
+  knight-questor-flesh: { name: Knight-Questor Flesh, hex: "#83574C" }
+  krieg-khaki: { name: Krieg Khaki, hex: "#BFBD80" }
+  liberator-gold: { name: Liberator Gold, type: metallic, hex: "#DBC39F" }
+  loren-forest: { name: Loren Forest, hex: "#556B54" }
+  lothern-blue: { name: Lothern Blue, hex: "#37A2CE" }
+  lugganath-orange: { name: Lugganath Orange, hex: "#F78F6A" }
+  moot-green: { name: Moot Green, hex: "#599938" }
+  nurgling-green: { name: Nurgling Green, hex: "#879476" }
+  ogryn-camo: { name: Ogryn Camo, hex: "#AAA472" }
+  pallid-wych-flesh: { name: Pallid Wych Flesh, hex: "#DDD9D6" }
+  phalanx-yellow: { name: Phalanx Yellow, hex: "#FCD52F" }
+  pink-horror: { name: Pink Horror, hex: "#C44B5A" }
+  runefang-steel: { name: Runefang Steel, type: metallic, hex: "#D8D8DA" }
+  russ-grey: { name: Russ Grey, hex: "#6485A8" }
+  screaming-skull: { name: Screaming Skull, hex: "#E2D2B8" }
+  skarsnik-green: { name: Skarsnik Green, hex: "#688D57" }
+  skavenblight-dinge: { name: Skavenblight Dinge, hex: "#3D4B4C" }
+  skrag-brown: { name: Skrag Brown, hex: "#A15428" }
+  skullcrusher-brass: { name: Skullcrusher Brass, type: metallic, hex: "#D8B07B" }
+  slaanesh-grey: { name: Slaanesh Grey, hex: "#8F839B" }
+  sons-of-horus-green: { name: Sons of Horus Green, hex: "#315E5B" }
+  sotek-green: { name: Sotek Green, hex: "#006873" }
+  squig-orange: { name: Squig Orange, hex: "#C55A50" }
+  stormhost-silver: { name: Stormhost Silver, type: metallic, hex: "#E6E6EA" }
+  stormvermin-fur: { name: Stormvermin Fur, hex: "#555650" }
+  straken-green: { name: Straken Green, hex: "#7C8B6E" }
+  sybarite-green: { name: Sybarite Green, hex: "#21A784" }
+  sycorax-bronze: { name: Sycorax Bronze, type: metallic, hex: "#CEB4A0" }
+  tallarn-sand: { name: Tallarn Sand, hex: "#BB9662" }
+  tau-light-ochre: { name: Tau Light Ochre, hex: "#E69448" }
+  teclis-blue: { name: Teclis Blue, hex: "#006EAD" }
+  temple-guard-blue: { name: Temple Guard Blue, hex: "#008E9C" }
+  thunderhawk-blue: { name: Thunderhawk Blue, hex: "#405B6C" }
+  troll-slayer-orange: { name: Troll Slayer Orange, hex: "#F46E39" }
+  tuskgor-fur: { name: Tuskgor Fur, hex: "#973C37" }
+  ulthuan-grey: { name: Ulthuan Grey, hex: "#C4C9C5" }
+  ungor-flesh: { name: Ungor Flesh, hex: "#D49663" }
+  ushabti-bone: { name: Ushabti Bone, hex: "#BFAB88" }
+  vulkan-green: { name: Vulkan Green, hex: "#3F5549" }
+  warboss-green: { name: Warboss Green, hex: "#42713D" }
+  warpfiend-grey: { name: Warpfiend Grey, hex: "#6A6786" }
+  warpstone-glow: { name: Warpstone Glow, hex: "#006930" }
+  wazdakka-red: { name: Wazdakka Red, hex: "#A4183D" }
+  white-scar: { name: White Scar, hex: "#FFFFFF" }
+  wild-rider-red: { name: Wild Rider Red, hex: "#DB4E3A" }
+  word-bearers-red: { name: Word Bearers Red, hex: "#602227" }
+  xereus-purple: { name: Xereus Purple, hex: "#3B2053" }
+  yriel-yellow: { name: Yriel Yellow, hex: "#F8C02F" }
+  zamesi-desert: { name: Zamesi Desert, hex: "#AE7929" }

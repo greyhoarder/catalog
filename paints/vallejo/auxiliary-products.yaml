@@ -1,0 +1,22 @@
+# Source: Vallejo catalogue 2026 (R02). Codes of the smallest bottle.
+name: Auxiliary Products
+brand: Vallejo
+type: medium
+paints:
+  airbrush-thinner: { name: Airbrush Thinner, code: "71.261" }
+  airbrush-flow-improver: { name: Airbrush Flow Improver, code: "71.262" }
+  thinner-medium: { name: Thinner Medium, code: "70.524" }
+  matt-base: { name: Matt Base, code: "70.540" }
+  gloss-medium: { name: Gloss Medium, code: "70.470" }
+  metal-medium: { name: Metal Medium, code: "70.521" }
+  glaze-medium: { name: Glaze Medium, code: "70.596" }
+  retarder-medium: { name: Retarder Medium, code: "70.597" }
+  crackle-medium: { name: Crackle Medium, code: "70.598" }
+  chipping-medium: { name: Chipping Medium, code: "73.214" }
+  gloss-varnish: { name: Gloss Varnish, code: "70.510", type: varnish }
+  matt-varnish: { name: Matt Varnish, code: "70.520", type: varnish }
+  satin-varnish: { name: Satin Varnish, code: "70.522", type: varnish }
+  gloss-polyurethane-varnish: { name: Gloss Polyurethane Varnish, code: "72.650", type: varnish }
+  matt-polyurethane-varnish: { name: Matt Polyurethane Varnish, code: "72.651", type: varnish }
+  satin-polyurethane-varnish: { name: Satin Polyurethane Varnish, code: "72.652", type: varnish }
+  ultra-matt-polyurethane-varnish: { name: Ultra Matt Polyurethane Varnish, code: "72.653", type: varnish }

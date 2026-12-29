@@ -1,0 +1,37 @@
+# Colors: the 2026 Warhammer Colour chart, as measured by Paint Commons
+# (CC0). Discontinued: marked so by a retailer and missing from that chart.
+name: Dry
+brand: Citadel
+type: dry
+paints:
+  astorath-red: { name: Astorath Red, hex: "#AC312A" }
+  changeling-pink: { name: Changeling Pink }
+  chronus-blue: { name: Chronus Blue }
+  dawnstone: { name: Dawnstone, hex: "#6F746D" }
+  eldar-flesh: { name: Eldar Flesh, hex: "#EBBE83" }
+  etherium-blue: { name: Etherium Blue, hex: "#A2B8CF" }
+  golden-griffon: { name: Golden Griffon, hex: "#C4B28E" }
+  golgfag-brown: { name: Golgfag Brown, hex: "#935232" }
+  hellion-green: { name: Hellion Green, discontinued: true }
+  hexos-palesun: { name: Hexos Palesun, hex: "#FFF35F" }
+  hoeth-blue: { name: Hoeth Blue, hex: "#4E7DB1" }
+  imrik-blue: { name: Imrik Blue, hex: "#1090C1" }
+  kindleflame: { name: Kindleflame, discontinued: true }
+  longbeard-grey: { name: Longbeard Grey, hex: "#DFDECA" }
+  lucius-lilac: { name: Lucius Lilac, hex: "#B69FCD" }
+  necron-compound: { name: Necron Compound, hex: "#C2C9CC" }
+  niblet-green: { name: Niblet Green, hex: "#488E36" }
+  nurgling-green: { name: Nurgling Green, hex: "#849B63" }
+  praxeti-white: { name: Praxeti White }
+  ryza-rust: { name: Ryza Rust, hex: "#F36E2D" }
+  sigmarite: { name: Sigmarite }
+  skink-blue: { name: Skink Blue, hex: "#59BFCD" }
+  slaanesh-grey: { name: Slaanesh Grey }
+  stormfang: { name: Stormfang, hex: "#6084A8" }
+  sylvaneth-bark: { name: Sylvaneth Bark, hex: "#524B3B" }
+  terminatus-stone: { name: Terminatus Stone, hex: "#CABAA1" }
+  thunderhawk-blue: { name: Thunderhawk Blue, discontinued: true }
+  tyrant-skull: { name: Tyrant Skull, hex: "#CDC586" }
+  underhive-ash: { name: Underhive Ash, hex: "#BFBD80" }
+  verminlord-hide: { name: Verminlord Hide }
+  wrack-white: { name: Wrack White, hex: "#D7D3D2" }

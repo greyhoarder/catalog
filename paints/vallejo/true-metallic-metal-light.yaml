@@ -1,0 +1,26 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: True Metallic Metal Light
+brand: Vallejo
+type: metallic
+paints:
+  sterling-silver: { name: Sterling Silver, code: "77.101", hex: "#E9E9E8" }
+  radiant-yellow: { name: Radiant Yellow, code: "77.102", hex: "#E5CF23" }
+  imperial-gold: { name: Imperial Gold, code: "77.103", hex: "#CC9F5A" }
+  ancient-copper: { name: Ancient Copper, code: "77.104", hex: "#DF936A" }
+  forged-red: { name: Forged Red, code: "77.105", hex: "#E56E1F" }
+  ruby-red: { name: Ruby Red, code: "77.106", hex: "#EA8C7A" }
+  crimson-magenta: { name: Crimson Magenta, code: "77.107", hex: "#E087B1" }
+  amethyst-purple: { name: Amethyst Purple, code: "77.108", hex: "#C290C0" }
+  celestial-violet: { name: Celestial Violet, code: "77.109", hex: "#B39BCA" }
+  ultramarine-blue: { name: Ultramarine Blue, code: "77.110", hex: "#79ADCA" }
+  sapphire-blue: { name: Sapphire Blue, code: "77.111", hex: "#1FA7DF" }
+  hydra-turquoise: { name: Hydra Turquoise, code: "77.112", hex: "#75C8D9" }
+  beetle-green: { name: Beetle Green, code: "77.113", hex: "#86C7A9" }
+  dusken-green: { name: Dusken Green, code: "77.114", hex: "#68A974" }
+  amber-green: { name: Amber Green, code: "77.115", hex: "#A0AA59" }
+  greenish-gold: { name: Greenish Gold, code: "77.116", hex: "#ECD167" }
+  arcane-gold: { name: Arcane Gold, code: "77.117", hex: "#DDB161" }
+  rusty-metal: { name: Rusty Metal, code: "77.118", hex: "#C0947E" }
+  aged-metal: { name: Aged Metal, code: "77.119", hex: "#B0A068" }
+  obsidian-black: { name: Obsidian Black, code: "77.120", hex: "#939595" }

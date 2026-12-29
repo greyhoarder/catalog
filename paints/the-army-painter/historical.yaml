@@ -1,0 +1,91 @@
+# The paints of the World War II sets. Source: The Army Painter's Historical
+# to Fanatic comparison chart 2026, colors sampled from it.
+name: Historical
+brand: The Army Painter
+type: opaque
+paints:
+  canvas: { name: Canvas, hex: "#AB9C80" }
+  medium-drab: { name: Medium Drab, hex: "#535236" }
+  dark-drab: { name: Dark Drab, hex: "#2C3E35" }
+  boot-brown: { name: Boot Brown, hex: "#3C2C27" }
+  dark-olive: { name: Dark Olive, hex: "#282624" }
+  rifle-brown: { name: Rifle Brown, hex: "#4D2B23" }
+  paratrooper-tan: { name: Paratrooper Tan, hex: "#9E7B6C" }
+  light-drab: { name: Light Drab, hex: "#728451" }
+  ensign-blue: { name: Ensign Blue, hex: "#003460" }
+  life-vest-yellow: { name: Life Vest Yellow, hex: "#FECB00" }
+  rosy-skin: { name: Rosy Skin, hex: "#F49A7D" }
+  flag-red: { name: Flag Red, hex: "#DE1212" }
+  black-tone: { name: Black Tone, type: wash, hex: "#252521" }
+  rust: { name: Rust, type: effect, hex: "#BF4A17" }
+  brown-tone: { name: Brown Tone, type: wash, hex: "#352614" }
+  military-shade: { name: Military Shade, type: wash, hex: "#353814" }
+  steel: { name: Steel, type: metallic, hex: "#585B5A" }
+  warm-skin-tone: { name: Warm Skin Tone, type: wash, hex: "#916343" }
+  matt-black: { name: Matt Black, hex: "#000000" }
+  matt-white: { name: Matt White, hex: "#FFFFFF" }
+  light-feldgrau: { name: Light Feldgrau, hex: "#719382" }
+  mid-feldgrau: { name: Mid Feldgrau, hex: "#405547" }
+  dark-feldgrau: { name: Dark Feldgrau, hex: "#2C3E35" }
+  camo-sand: { name: Camo Sand, hex: "#AC7C33" }
+  camo-brown: { name: Camo Brown, hex: "#6A3127" }
+  strap-grey: { name: Strap Grey, hex: "#2A2B2F" }
+  german-camo-green: { name: German Camo Green, hex: "#297542" }
+  tanker-grey: { name: Tanker Grey, hex: "#778B9E" }
+  leather-brown: { name: Leather Brown, hex: "#694333" }
+  weathered-skin: { name: Weathered Skin, hex: "#D88779" }
+  command-red: { name: Command Red, hex: "#DE1212" }
+  light-battle-dress: { name: Light Battle Dress, hex: "#9C8F70" }
+  mid-battle-dress: { name: Mid Battle Dress, hex: "#5B4E31" }
+  dark-battle-dress: { name: Dark Battle Dress, hex: "#453926" }
+  beret-maroon: { name: Beret Maroon, hex: "#66181A" }
+  webbing-green: { name: Webbing Green, hex: "#3E482A" }
+  british-camo-green: { name: British Camo Green, hex: "#698751" }
+  mud-spatter: { name: Mud Spatter, hex: "#3E2B1B" }
+  fair-skin: { name: Fair Skin, hex: "#E9A38C" }
+  webbing-khaki: { name: Webbing Khaki, hex: "#CFAF57" }
+  commando-green: { name: Commando Green, hex: "#1E3C41" }
+  banner-red: { name: Banner Red, hex: "#79141B" }
+  navy-blue: { name: Navy Blue, hex: "#173141" }
+  telogreika-ochre: { name: Telogreika Ochre, hex: "#AE8556" }
+  light-soviet-khaki: { name: Light Soviet Khaki, hex: "#948E4B" }
+  mid-soviet-khaki: { name: Mid Soviet Khaki, hex: "#5C572B" }
+  dark-soviet-khaki: { name: Dark Soviet Khaki, hex: "#3F3A26" }
+  steel-helmet-green: { name: Steel Helmet Green, hex: "#55562D" }
+  peachy-skin: { name: Peachy Skin, hex: "#FCDBBC" }
+  ammo-pouch-brown: { name: Ammo Pouch Brown, hex: "#645241" }
+  dark-boot-brown: { name: Dark Boot Brown, hex: "#474130" }
+  yellow-ochre: { name: Yellow Ochre, hex: "#A98B4D" }
+  senshi-skin: { name: Senshi Skin, hex: "#DEC59A" }
+  helmet-brown: { name: Helmet Brown, hex: "#494C27" }
+  kawa-brown: { name: Kawa Brown, hex: "#A05F37" }
+  light-imperial-khaki: { name: Light Imperial Khaki, hex: "#9BA474" }
+  mid-imperial-khaki: { name: Mid Imperial Khaki, hex: "#8EA27B" }
+  dark-imperial-khaki: { name: Dark Imperial Khaki, hex: "#70856A" }
+  meisai-green: { name: Meisai Green, hex: "#00533A" }
+  light-mustard-khaki: { name: Light Mustard Khaki, hex: "#AD9D5E" }
+  mid-mustard-khaki: { name: Mid Mustard Khaki, hex: "#98874B" }
+  dark-mustard-khaki: { name: Dark Mustard Khaki, hex: "#6B6035" }
+  hanpu-beige: { name: Hanpu Beige, hex: "#BDB896" }
+  imperial-red: { name: Imperial Red, hex: "#DE1212" }
+  shin-gunto-gold: { name: Shin Gunto Gold, type: metallic, hex: "#A9760F" }
+  light-khaki-drill: { name: Light Khaki Drill, hex: "#D9C595" }
+  mid-khaki-drill: { name: Mid Khaki Drill, hex: "#B99B70" }
+  deep-khaki-drill: { name: Deep Khaki Drill, hex: "#8F7753" }
+  desert-webbing: { name: Desert Webbing, hex: "#BBB67B" }
+  stone-grey: { name: Stone Grey, hex: "#BEB49F" }
+  greatcoat-green: { name: Greatcoat Green, hex: "#787838" }
+  desert-olive-green: { name: Desert Olive Green, hex: "#959B85" }
+  dark-leather: { name: Dark Leather, hex: "#2D2C30" }
+  tanned-skin: { name: Tanned Skin, hex: "#E4A98D" }
+  soft-tone: { name: Soft Tone, type: wash, hex: "#65472A" }
+  light-dak-sand: { name: Light DAK Sand, hex: "#E8B46B" }
+  mid-dak-sand: { name: Mid DAK Sand, hex: "#B78B4C" }
+  dark-dak-sand: { name: Dark DAK Sand, hex: "#8A6431" }
+  desert-skin: { name: Desert Skin, hex: "#AE7248" }
+  bleached-strap-grey: { name: Bleached Strap Grey, hex: "#404142" }
+  light-dak-green: { name: Light DAK Green, hex: "#7B8850" }
+  mid-dak-green: { name: Mid DAK Green, hex: "#525D32" }
+  dark-dak-green: { name: Dark DAK Green, hex: "#434928" }
+  raw-wool: { name: Raw Wool, hex: "#818B6F" }
+  schilf-green: { name: Schilf Green, hex: "#2C4527" }

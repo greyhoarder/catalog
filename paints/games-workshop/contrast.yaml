@@ -1,0 +1,67 @@
+# Colors: the 2026 Warhammer Colour chart, as measured by Paint Commons
+# (CC0). Codes: product list of a retailer.
+name: Contrast
+brand: Citadel
+type: contrast
+paints:
+  aeldari-emerald: { name: Aeldari Emerald, code: "29-48", hex: "#00B9AB" }
+  aethermatic-blue: { name: Aethermatic Blue, code: "29-41" }
+  aggaros-dunes: { name: Aggaros Dunes, code: "29-25" }
+  akhelian-green: { name: Akhelian Green, code: "29-19" }
+  apothecary-white: { name: Apothecary White, code: "29-34", hex: "#CED0CB" }
+  asurmen-blue: { name: Asurmen Blue, code: "29-59", hex: "#006AA4" }
+  baal-red: { name: Baal Red, code: "29-67", hex: "#CD2D37" }
+  bad-moon-yellow: { name: Bad Moon Yellow, code: "29-53", hex: "#F5D623" }
+  basilicanum-grey: { name: Basilicanum Grey, code: "29-37" }
+  black-legion: { name: Black Legion, code: "29-45", hex: "#2B292C" }
+  black-templar: { name: Black Templar, code: "29-38" }
+  blood-angels-red: { name: Blood Angels Red, code: "29-12" }
+  briar-queen-chill: { name: Briar Queen Chill, code: "29-56", hex: "#9CC1B9" }
+  celestium-blue: { name: Celestium Blue, code: "29-60", hex: "#2A3E8B" }
+  creed-camo: { name: Creed Camo, code: "29-23" }
+  cygor-brown: { name: Cygor Brown, code: "29-29" }
+  dark-angels-green: { name: Dark Angels Green, code: "29-20" }
+  darkoath-flesh: { name: Darkoath Flesh, code: "29-33" }
+  doomfire-magenta: { name: Doomfire Magenta, code: "29-66", hex: "#E61072" }
+  dreadful-visage: { name: Dreadful Visage, code: "29-65", hex: "#CFCBCC" }
+  flesh-tearers-red: { name: Flesh Tearers Red, code: "29-13" }
+  frostheart: { name: Frostheart, code: "29-57", hex: "#0087B9" }
+  fyreslayer-flesh: { name: Fyreslayer Flesh, code: "29-31" }
+  garaghaks-sewer: { name: "Garaghak's Sewer", code: "29-44", hex: "#573921" }
+  gore-grunta-fur: { name: Gore-Grunta Fur, code: "29-28" }
+  gryph-charger-grey: { name: Gryph-Charger Grey, code: "29-35" }
+  gryph-hound-orange: { name: Gryph-Hound Orange, code: "29-11" }
+  guilliman-flesh: { name: Guilliman Flesh, code: "29-32" }
+  gutrippa-flesh: { name: Gutrippa Flesh, code: "29-49", hex: "#C7CE81" }
+  hexwraith-flame: { name: Hexwraith Flame, code: "27-20", hex: "#9BD19F" }
+  imperial-fist: { name: Imperial Fist, code: "29-54", hex: "#FFE401" }
+  ironjawz-yellow: { name: Ironjawz Yellow, code: "29-52", hex: "#E3C322" }
+  iyanden-yellow: { name: Iyanden Yellow, code: "29-10" }
+  karandras-green: { name: Karandras Green, code: "29-50", hex: "#24B34A" }
+  kroxigor-scales: { name: Kroxigor Scales, code: "29-55", hex: "#00AAA7" }
+  leviadon-blue: { name: Leviadon Blue, code: "29-17" }
+  leviathan-purple: { name: Leviathan Purple, code: "29-62", hex: "#3C1F57" }
+  luxion-purple: { name: Luxion Purple, code: "29-63", hex: "#603E92" }
+  magmadroth-flame: { name: Magmadroth Flame, code: "29-68", hex: "#EB512D" }
+  magos-purple: { name: Magos Purple, code: "29-16" }
+  mantis-warriors-green: { name: Mantis Warriors Green, code: "29-47", hex: "#A2A425" }
+  militarum-green: { name: Militarum Green, code: "29-24" }
+  nazdreg-yellow: { name: Nazdreg Yellow, code: "29-21" }
+  nighthaunt-gloom: { name: Nighthaunt Gloom, code: "27-19", hex: "#56808C" }
+  ork-flesh: { name: Ork Flesh, code: "29-22" }
+  plaguebearer-flesh: { name: Plaguebearer Flesh, code: "29-42" }
+  pylar-glacier: { name: Pylar Glacier, code: "29-58", hex: "#C6D4D4" }
+  ratling-grime: { name: Ratling Grime, code: "29-46", hex: "#867559" }
+  shyish-purple: { name: Shyish Purple, code: "29-15" }
+  sigvald-burgundy: { name: Sigvald Burgundy, code: "29-64", hex: "#6E2753" }
+  skeleton-horde: { name: Skeleton Horde, code: "29-26", hex: "#C0A576" }
+  snakebite-leather: { name: Snakebite Leather, code: "29-27" }
+  space-wolves-grey: { name: Space Wolves Grey, code: "29-36" }
+  stormfiend: { name: Stormfiend, code: "29-61", hex: "#1B6A8B" }
+  striking-scorpion-green: { name: Striking Scorpion Green, code: "29-51", hex: "#70BF52" }
+  talassar-blue: { name: Talassar Blue, code: "29-39" }
+  terradon-turquoise: { name: Terradon Turquoise, code: "29-43" }
+  ultramarines-blue: { name: Ultramarines Blue, code: "29-18" }
+  volupus-pink: { name: Volupus Pink, code: "29-14" }
+  warp-lightning: { name: Warp Lightning, code: "29-40" }
+  wyldwood: { name: Wyldwood, code: "29-30" }

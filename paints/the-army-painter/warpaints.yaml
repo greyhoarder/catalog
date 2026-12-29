@@ -1,0 +1,131 @@
+# The original range, replaced by Warpaints Fanatic. Source: The Army
+# Painter's Warpaints conversion chart, colors sampled from it.
+name: Warpaints
+brand: The Army Painter
+type: opaque
+discontinued: true
+paints:
+  wizards-orb: { name: Wizards Orb, hex: "#077361" }
+  elemental-bolt: { name: Elemental Bolt, hex: "#118F77" }
+  toxic-mist: { name: Toxic Mist, hex: "#3CBBC0" }
+  royal-cloak: { name: Royal Cloak, hex: "#119196" }
+  hydra-turquoise: { name: Hydra Turquoise, hex: "#0F939C" }
+  deep-blue: { name: Deep Blue, hex: "#053E5A" }
+  griffon-blue: { name: Griffon Blue, hex: "#1A4779" }
+  ultramarine-blue: { name: Ultramarine Blue, hex: "#0C5683" }
+  viking-blue: { name: Viking Blue, hex: "#0B5D98" }
+  electric-blue: { name: Electric Blue, hex: "#4F88BA" }
+  ice-storm: { name: Ice Storm, hex: "#639EC9" }
+  voidshield-blue: { name: Voidshield Blue, hex: "#369FD5" }
+  troglodyte-blue: { name: Troglodyte Blue, hex: "#1088BA" }
+  crystal-blue: { name: Crystal Blue, hex: "#107BBD" }
+  dark-sky: { name: Dark Sky, hex: "#334F5F" }
+  wolf-grey: { name: Wolf Grey, hex: "#577B8E" }
+  fog-grey: { name: Fog Grey, hex: "#7B97B1" }
+  gorgon-hide: { name: Gorgon Hide, hex: "#D1D7E8" }
+  matt-black: { name: Matt Black, hex: "#030404" }
+  necromancer-cloak: { name: Necromancer Cloak, hex: "#353C31" }
+  dungeon-grey: { name: Dungeon Grey, hex: "#686C71" }
+  field-grey: { name: Field Grey, hex: "#7D817B" }
+  uniform-grey: { name: Uniform Grey, hex: "#5D686D" }
+  castle-grey: { name: Castle Grey, hex: "#8B887F" }
+  hardened-carapace: { name: Hardened Carapace, hex: "#535149" }
+  hemp-rope: { name: Hemp Rope, hex: "#997D38" }
+  monster-brown: { name: Monster Brown, hex: "#885E25" }
+  leather-brown: { name: Leather Brown, hex: "#7E5120" }
+  dirt-spatter: { name: Dirt Spatter, hex: "#623A1F" }
+  oak-brown: { name: Oak Brown, hex: "#442610" }
+  basilisk-brown: { name: Basilisk Brown, hex: "#CF852A" }
+  sulfide-ochre: { name: Sulfide Ochre, hex: "#C8882B" }
+  desert-yellow: { name: Desert Yellow, hex: "#C49F2E" }
+  moon-dust: { name: Moon Dust, hex: "#E8D468" }
+  arid-earth: { name: Arid Earth, hex: "#FBEFC6" }
+  babe-blonde: { name: Babe Blonde, hex: "#F9DB0D" }
+  daemonic-yellow: { name: Daemonic Yellow, hex: "#FBD805" }
+  phoenix-flames: { name: Phoenix Flames, hex: "#F7A21C" }
+  fire-lizard: { name: Fire Lizard, hex: "#D67128" }
+  lava-orange: { name: Lava Orange, hex: "#E04926" }
+  mythical-orange: { name: Mythical Orange, hex: "#E22F26" }
+  mars-red: { name: Mars Red, hex: "#B63B36" }
+  pure-red: { name: Pure Red, hex: "#CB2027" }
+  dragon-red: { name: Dragon Red, hex: "#991C1F" }
+  abomination-gore: { name: Abomination Gore, hex: "#A33026" }
+  vampire-red: { name: Vampire Red, hex: "#971B28" }
+  chaotic-red: { name: Chaotic Red, hex: "#6D2211" }
+  crusted-sore: { name: Crusted Sore, hex: "#631A1D" }
+  wasteland-soil: { name: Wasteland Soil, hex: "#774B58" }
+  grimoire-purple: { name: Grimoire Purple, hex: "#7A5756" }
+  dark-stone: { name: Dark Stone, hex: "#5E5852" }
+  cultist-robe: { name: Cultist Robe, hex: "#777364" }
+  werewolf-fur: { name: Werewolf Fur, hex: "#796352" }
+  banshee-brown: { name: Banshee Brown, hex: "#C9B89E" }
+  brainmatter-beige: { name: Brainmatter Beige, hex: "#F4F4E4" }
+  spaceship-exterior: { name: Spaceship Exterior, hex: "#D6D7D7" }
+  stone-golem: { name: Stone Golem, hex: "#C3C3BD" }
+  matt-white: { name: Matt White, hex: "#FFFFFF" }
+  ash-grey: { name: Ash Grey, hex: "#A4A5A1" }
+  mutant-hue: { name: Mutant Hue, hex: "#AD8A8C" }
+  oozing-purple: { name: Oozing Purple, hex: "#B29CB8" }
+  orc-blood: { name: Orc Blood, hex: "#914C7B" }
+  alien-purple: { name: Alien Purple, hex: "#482970" }
+  warlock-purple: { name: Warlock Purple, hex: "#AA3A69" }
+  pixie-pink: { name: Pixie Pink, hex: "#D77C83" }
+  centaur-skin: { name: Centaur Skin, hex: "#E2B1A4" }
+  scar-tissue: { name: Scar Tissue, hex: "#CF8C75" }
+  tanned-flesh: { name: Tanned Flesh, hex: "#BD7053" }
+  fur-brown: { name: Fur Brown, hex: "#A13B22" }
+  troll-claws: { name: Troll Claws, hex: "#CD883B" }
+  barbarian-flesh: { name: Barbarian Flesh, hex: "#E89B56" }
+  kobold-skin: { name: Kobold Skin, hex: "#CFAC89" }
+  elven-flesh: { name: Elven Flesh, hex: "#F9BD92" }
+  corpse-pale: { name: Corpse Pale, hex: "#F0D0B0" }
+  toxic-boils: { name: Toxic Boils, hex: "#AC7382" }
+  skeleton-bone: { name: Skeleton Bone, hex: "#D5C99C" }
+  mummy-robes: { name: Mummy Robes, hex: "#EADDD5" }
+  drake-tooth: { name: Drake Tooth, hex: "#D4D2BB" }
+  necrotic-flesh: { name: Necrotic Flesh, hex: "#B9C28F" }
+  combat-fatigues: { name: Combat Fatigues, hex: "#868D5C" }
+  venom-wyrm: { name: Venom Wyrm, hex: "#68663E" }
+  filthy-cape: { name: Filthy Cape, hex: "#7E785C" }
+  crypt-wraith: { name: Crypt Wraith, hex: "#5E5F4C" }
+  elf-green: { name: Elf Green, hex: "#4C5223" }
+  commando-green: { name: Commando Green, hex: "#857F36" }
+  witch-brew: { name: Witch Brew, hex: "#91953D" }
+  scaly-hide: { name: Scaly Hide, hex: "#82943E" }
+  goblin-green: { name: Goblin Green, hex: "#409243" }
+  kraken-skin: { name: Kraken Skin, hex: "#72C087" }
+  greenskin: { name: Greenskin, hex: "#0E6735" }
+  angel-green: { name: Angel Green, hex: "#16361B" }
+  mouldy-clothes: { name: Mouldy Clothes, hex: "#397639" }
+  army-green: { name: Army Green, hex: "#557237" }
+  snake-scales: { name: Snake Scales, hex: "#8CB03E" }
+  jungle-green: { name: Jungle Green, hex: "#8EAC3E" }
+  poisonous-cloud: { name: Poisonous Cloud, hex: "#CFDA2B" }
+  dry-rust: { name: Dry Rust, type: effect, hex: "#B65C2A" }
+  glistening-blood: { name: Glistening Blood, type: effect, hex: "#B62B28" }
+  wet-mud: { name: Wet Mud, type: effect, hex: "#915B32" }
+  disgusting-slime: { name: Disgusting Slime, type: effect, hex: "#B9A733" }
+  brush-on-primer: { name: Brush-On Primer, type: primer, hex: "#A1A2A2" }
+  warpaints-mixing-medium: { name: Warpaints Mixing Medium, type: medium }
+  quickshade-wash-mixing-medium: { name: Quickshade Wash Mixing Medium, type: medium }
+  anti-shine-matt-varnish: { name: Anti-Shine Matt Varnish, type: varnish }
+  gloss-varnish: { name: Gloss Varnish, type: varnish }
+  rough-iron: { name: Rough Iron, type: metallic, hex: "#2D1614" }
+  gun-metal: { name: Gun Metal, type: metallic, hex: "#7D7C7B" }
+  plate-mail-metal: { name: Plate Mail Metal, type: metallic, hex: "#929190" }
+  shining-silver: { name: Shining Silver, type: metallic, hex: "#B7B6B5" }
+  weapon-bronze: { name: Weapon Bronze, type: metallic, hex: "#EC7C39" }
+  true-copper: { name: True Copper, type: metallic, hex: "#EC9051" }
+  greedy-gold: { name: Greedy Gold, type: metallic, hex: "#F79E32" }
+  bright-gold: { name: Bright Gold, type: metallic, hex: "#E0A42C" }
+  red-tone: { name: Red Tone, type: wash, hex: "#491E13" }
+  flesh-wash: { name: Flesh Wash, type: wash, hex: "#491E13" }
+  light-tone: { name: Light Tone, type: wash, hex: "#B7792B" }
+  dark-tone: { name: Dark Tone, type: wash, hex: "#030405" }
+  mid-brown: { name: Mid Brown, type: wash, hex: "#935B26" }
+  strong-tone: { name: Strong Tone, type: wash, hex: "#382A16" }
+  purple-tone: { name: Purple Tone, type: wash, hex: "#2A1B4E" }
+  green-tone: { name: Green Tone, type: wash, hex: "#1C301C" }
+  military-shader: { name: Military Shader, type: wash, hex: "#4E632D" }
+  blue-tone: { name: Blue Tone, type: wash, hex: "#0B2845" }
+  soft-tone: { name: Soft Tone, type: wash, hex: "#532B19" }

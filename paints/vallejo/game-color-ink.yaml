@@ -1,0 +1,18 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Game Color Ink
+brand: Vallejo
+type: ink
+paints:
+  white: { name: White, code: "72.082", hex: "#FFFFFF" }
+  skin: { name: Skin, code: "72.093", hex: "#442018" }
+  yellow: { name: Yellow, code: "72.085", hex: "#E99B12" }
+  red: { name: Red, code: "72.086", hex: "#A71521" }
+  magenta: { name: Magenta, code: "72.083", hex: "#9B2241" }
+  violet: { name: Violet, code: "72.087", hex: "#49315E" }
+  blue: { name: Blue, code: "72.088", hex: "#153768" }
+  dark-turquoise: { name: Dark Turquoise, code: "72.084", hex: "#043E3C" }
+  green: { name: Green, code: "72.089", hex: "#007033" }
+  black-green: { name: Black Green, code: "72.090", hex: "#243A2B" }
+  sepia: { name: Sepia, code: "72.091", hex: "#332512" }
+  black: { name: Black, code: "72.094", hex: "#000000" }

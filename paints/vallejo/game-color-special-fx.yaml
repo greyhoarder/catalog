@@ -1,0 +1,18 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Game Color Special FX
+brand: Vallejo
+type: effect
+paints:
+  vomit: { name: Vomit, code: "72.600", hex: "#F5AD30" }
+  fresh-blood: { name: Fresh Blood, code: "72.601", hex: "#EC665C" }
+  thick-blood: { name: Thick Blood, code: "72.602", hex: "#9A493C" }
+  demon-blood: { name: Demon Blood, code: "72.603", hex: "#7A5387" }
+  frost: { name: Frost, code: "72.604", hex: "#70B7E3" }
+  green-rust: { name: Green Rust, code: "72.605", hex: "#97C6B2" }
+  bile: { name: Bile, code: "72.606", hex: "#BDCF11" }
+  acid: { name: Acid, code: "72.607", hex: "#6BA361" }
+  corrosion: { name: Corrosion, code: "72.608", hex: "#65352B" }
+  rust: { name: Rust, code: "72.609", hex: "#715850" }
+  galvanic-corrosion: { name: Galvanic Corrosion, code: "72.610", hex: "#D9833B" }
+  moss-and-lichen: { name: Moss and Lichen, code: "72.611", hex: "#D4CC5D" }

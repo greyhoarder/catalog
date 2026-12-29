@@ -1,0 +1,14 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Game Color Wash
+brand: Vallejo
+type: wash
+paints:
+  yellow: { name: Yellow, code: "73.208", hex: "#F4E722" }
+  flesh: { name: Flesh, code: "73.204", hex: "#A67565" }
+  red: { name: Red, code: "73.206", hex: "#C53B37" }
+  violet: { name: Violet, code: "73.209", hex: "#7E448F" }
+  blue: { name: Blue, code: "73.207", hex: "#327FBE" }
+  umber: { name: Umber, code: "73.203", hex: "#7A6554" }
+  sepia: { name: Sepia, code: "73.200", hex: "#785E39" }
+  black: { name: Black, code: "73.201", hex: "#4E4A4E" }

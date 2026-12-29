@@ -1,0 +1,77 @@
+# Source: Vallejo catalogue 2026 (R02), colors sampled from its color
+# charts.
+name: Mecha Color
+brand: Vallejo
+type: opaque
+paints:
+  pure-white: { name: Pure White, code: "69.001", hex: "#FFFFFF" }
+  white-grey: { name: White Grey, code: "69.002", hex: "#BCB9A8" }
+  off-white: { name: Off-White, code: "69.003", hex: "#EAE3C9" }
+  yellow: { name: Yellow, code: "69.004", hex: "#E59700" }
+  light-flesh: { name: Light Flesh, code: "69.005", hex: "#FBC990" }
+  pink: { name: Pink, code: "69.006", hex: "#D4735E" }
+  orange: { name: Orange, code: "69.007", hex: "#E84B19" }
+  red: { name: Red, code: "69.008", hex: "#A81F1B" }
+  sz-red: { name: SZ Red, code: "69.009", hex: "#912321" }
+  magenta: { name: Magenta, code: "69.010", hex: "#8A295E" }
+  dark-red: { name: Dark Red, code: "69.011", hex: "#60131F" }
+  purple: { name: Purple, code: "69.012", hex: "#8F6AA4" }
+  titan-blue: { name: Titan Blue, code: "69.013", hex: "#121D2C" }
+  grey-green: { name: Grey Green, code: "69.014", hex: "#465758" }
+  blue-grey: { name: Blue Grey, code: "69.015", hex: "#45656F" }
+  light-blue: { name: Light Blue, code: "69.016", hex: "#435E79" }
+  sky-blue: { name: Sky Blue, code: "69.017", hex: "#07ABCE" }
+  deep-blue: { name: Deep Blue, code: "69.018", hex: "#005E92" }
+  blue: { name: Blue, code: "69.019", hex: "#1B2247" }
+  electric-blue: { name: Electric Blue, code: "69.020", hex: "#1B245C" }
+  dark-blue: { name: Dark Blue, code: "69.021", hex: "#20313E" }
+  titan-dark-blue: { name: Titan Dark Blue, code: "69.022", hex: "#121C1B" }
+  turquoise: { name: Turquoise, code: "69.023", hex: "#00767B" }
+  stone-grey: { name: Stone Grey, code: "69.024", hex: "#768B88" }
+  light-green: { name: Light Green, code: "69.025", hex: "#B7B7A6" }
+  green: { name: Green, code: "69.026", hex: "#76816A" }
+  green-blue: { name: Green Blue, code: "69.027", hex: "#608662" }
+  olive-green: { name: Olive Green, code: "69.028", hex: "#4F613B" }
+  deep-green: { name: Deep Green, code: "69.029", hex: "#646C56" }
+  dark-green: { name: Dark Green, code: "69.030", hex: "#343424" }
+  grey-sand: { name: Grey Sand, code: "69.031", hex: "#8F8371" }
+  yellow-ochre: { name: Yellow Ochre, code: "69.032", hex: "#AE7020" }
+  sand-yellow: { name: Sand Yellow, code: "69.033", hex: "#F4BE57" }
+  brown: { name: Brown, code: "69.034", hex: "#694A30" }
+  chipping-brown: { name: Chipping Brown, code: "69.035", hex: "#2B1E16" }
+  light-grey: { name: Light Grey, code: "69.036", hex: "#77817E" }
+  grey: { name: Grey, code: "69.037", hex: "#5B6660" }
+  medium-grey: { name: Medium Grey, code: "69.038", hex: "#5A5B5A" }
+  grey-z: { name: Grey Z, code: "69.039", hex: "#50524D" }
+  phantom-grey: { name: Phantom Grey, code: "69.040", hex: "#212C2E" }
+  dark-grey-green: { name: Dark Grey Green, code: "69.041", hex: "#33302F" }
+  pure-black: { name: Pure Black, code: "69.042", hex: "#000000" }
+  yellow-fluorescent: { name: Yellow Fluorescent, code: "69.054", hex: "#DFDD12" }
+  orange-fluorescent: { name: Orange Fluorescent, code: "69.055", hex: "#E7450F" }
+  magenta-fluorescent: { name: Magenta Fluorescent, code: "69.056", hex: "#E30074" }
+  green-fluorescent: { name: Green Fluorescent, code: "69.057", hex: "#27A736" }
+  gunmetal: { name: Gunmetal, code: "69.058", type: metallic, hex: "#5C5C5A" }
+  gold: { name: Gold, code: "69.059", type: metallic, hex: "#C79E3A" }
+  old-gold: { name: Old Gold, code: "69.060", type: metallic, hex: "#AB8F50" }
+  copper: { name: Copper, code: "69.061", type: metallic, hex: "#A46642" }
+  bronze: { name: Bronze, code: "69.062", type: metallic, hex: "#977A39" }
+  steel: { name: Steel, code: "69.063", type: metallic, hex: "#8E8985" }
+  light-steel: { name: Light Steel, code: "69.064", type: metallic, hex: "#B3B5B9" }
+  dark-steel: { name: Dark Steel, code: "69.065", type: metallic, hex: "#757373" }
+  metallic-red: { name: Metallic Red, code: "69.066", type: metallic, hex: "#C05E5B" }
+  metallic-blue: { name: Metallic Blue, code: "69.067", type: metallic, hex: "#44566E" }
+  metallic-green: { name: Metallic Green, code: "69.068", type: metallic, hex: "#349D74" }
+  light-rust-wash: { name: Light Rust Wash, code: "69.505", type: wash, hex: "#EB7717" }
+  dark-rust-wash: { name: Dark Rust Wash, code: "69.507", type: wash, hex: "#E1570A" }
+  light-grey-wash: { name: Light Grey Wash, code: "69.515", type: wash, hex: "#C8C7C5" }
+  black-wash: { name: Black Wash, code: "69.518", type: wash, hex: "#000000" }
+  oiled-earth-wash: { name: Oiled Earth Wash, code: "69.521", type: wash, hex: "#6C5A4E" }
+  desert-dust-wash: { name: Desert Dust Wash, code: "69.522", type: wash, hex: "#D8BC7F" }
+  oil-stains-gloss: { name: Oil Stains (Gloss), code: "69.813", type: effect, hex: "#745418" }
+  fuel-stains-gloss: { name: Fuel Stains (Gloss), code: "69.814", type: effect, hex: "#9F6214" }
+  petrol-spills-gloss: { name: Petrol Spills (Gloss), code: "69.817", type: effect, hex: "#1A1C1F" }
+  brown-engine-soot-matt: { name: Brown Engine Soot (Matt), code: "69.818", type: effect, hex: "#60351C" }
+  rust-texture-matt: { name: Rust Texture (Matt), code: "69.821", type: texture, hex: "#693328" }
+  mecha-gloss-varnish: { name: Mecha Gloss Varnish, code: "69.701", type: varnish }
+  mecha-matt-varnish: { name: Mecha Matt Varnish, code: "69.702", type: varnish }
+  mecha-satin-varnish: { name: Mecha Satin Varnish, code: "69.703", type: varnish }

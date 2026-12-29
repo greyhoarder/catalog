@@ -1,0 +1,158 @@
+# Colors: the 2026 Tone Pro chart, as measured by Paint Commons (CC0). Codes
+# and barcodes: published by retailers, collected by Paint Commons.
+name: Tone Pro
+brand: Warhammer Colour
+type: opaque
+paints:
+  gnarlwood-1: { name: Gnarlwood 1, code: "20-021", barcode: "5011921275458", hex: "#332928" }
+  gnarlwood-2: { name: Gnarlwood 2, code: "20-022", barcode: "5011921275465", hex: "#504237" }
+  gnarlwood-3: { name: Gnarlwood 3, code: "20-023", barcode: "5011921275472", hex: "#715D45" }
+  gnarlwood-4: { name: Gnarlwood 4, code: "20-024", barcode: "5011921275489", hex: "#756858" }
+  gnarlwood-5: { name: Gnarlwood 5, code: "20-025", barcode: "5011921275496", hex: "#877A67" }
+  khemri-sands-1: { name: Khemri Sands 1, code: "20-031", barcode: "5011921275502", hex: "#6A4C18" }
+  khemri-sands-2: { name: Khemri Sands 2, code: "20-032", barcode: "5011921275519", hex: "#895D16" }
+  khemri-sands-3: { name: Khemri Sands 3, code: "20-033", barcode: "5011921275526", hex: "#AE7929" }
+  khemri-sands-4: { name: Khemri Sands 4, code: "20-034", barcode: "5011921275533", hex: "#CA8415" }
+  khemri-sands-5: { name: Khemri Sands 5, code: "20-035", barcode: "5011921275540", hex: "#D89916" }
+  necrolith-bone-1: { name: Necrolith Bone 1, code: "20-051", barcode: "5011921275557", hex: "#867563" }
+  necrolith-bone-2: { name: Necrolith Bone 2, code: "20-052", barcode: "5011921275564", hex: "#AD916C" }
+  necrolith-bone-3: { name: Necrolith Bone 3, code: "20-053", barcode: "5011921276424", hex: "#B89F80" }
+  necrolith-bone-4: { name: Necrolith Bone 4, code: "20-054", barcode: "5011921276431", hex: "#BFAB88" }
+  necrolith-bone-5: { name: Necrolith Bone 5, code: "20-055", barcode: "5011921276448", hex: "#BBB79E" }
+  carthalos-skin-1: { name: Carthalos Skin 1, code: "20-071", barcode: "5011921276455", hex: "#231814" }
+  carthalos-skin-2: { name: Carthalos Skin 2, code: "20-072", barcode: "5011921276462", hex: "#2B140E" }
+  carthalos-skin-3: { name: Carthalos Skin 3, code: "20-073", barcode: "5011921276479", hex: "#4D2315" }
+  carthalos-skin-4: { name: Carthalos Skin 4, code: "20-074", barcode: "5011921276486", hex: "#5D3B39" }
+  carthalos-skin-5: { name: Carthalos Skin 5, code: "20-075", barcode: "5011921276493", hex: "#795549" }
+  celestine-skin-1: { name: Celestine Skin 1, code: "20-091", barcode: "5011921276509", hex: "#C9826C" }
+  celestine-skin-2: { name: Celestine Skin 2, code: "20-092", barcode: "5011921276516", hex: "#D28C73" }
+  celestine-skin-3: { name: Celestine Skin 3, code: "20-093", barcode: "5011921276523", hex: "#D6967B" }
+  celestine-skin-4: { name: Celestine Skin 4, code: "20-094", barcode: "5011921276530", hex: "#E6A98D" }
+  celestine-skin-5: { name: Celestine Skin 5, code: "20-095", barcode: "5011921276547", hex: "#DBB39A" }
+  dataslate-grey-1: { name: Dataslate Grey 1, code: "20-101", barcode: "5011921276554", hex: "#2B2D28" }
+  dataslate-grey-2: { name: Dataslate Grey 2, code: "20-102", barcode: "5011921276561", hex: "#3D3D35" }
+  dataslate-grey-3: { name: Dataslate Grey 3, code: "20-103", barcode: "5011921276578", hex: "#555650" }
+  dataslate-grey-4: { name: Dataslate Grey 4, code: "20-104", barcode: "5011921276585", hex: "#737069" }
+  dataslate-grey-5: { name: Dataslate Grey 5, code: "20-105", barcode: "5011921276592", hex: "#878A83" }
+  blackstone-void-1: { name: Blackstone Void 1, code: "20-121", barcode: "5011921275878", hex: "#010207" }
+  blackstone-void-2: { name: Blackstone Void 2, code: "20-122", barcode: "5011921276615", hex: "#4E5359" }
+  blackstone-void-3: { name: Blackstone Void 3, code: "20-123", barcode: "5011921276622", hex: "#6F7074" }
+  blackstone-void-4: { name: Blackstone Void 4, code: "20-124", barcode: "5011921276639", hex: "#9C9D9F" }
+  blackstone-void-5: { name: Blackstone Void 5, code: "20-125", barcode: "5011921276646", hex: "#FFFFFF" }
+  carmine-blades-1: { name: Carmine Blades 1, code: "20-141", barcode: "5011921276653", hex: "#3B2729" }
+  carmine-blades-2: { name: Carmine Blades 2, code: "20-142", barcode: "5011921276660", hex: "#59363A" }
+  carmine-blades-3: { name: Carmine Blades 3, code: "20-143", barcode: "5011921276677", hex: "#72051C" }
+  carmine-blades-4: { name: Carmine Blades 4, code: "20-144", barcode: "5011921276684", hex: "#8E0425" }
+  carmine-blades-5: { name: Carmine Blades 5, code: "20-145", barcode: "5011921276691", hex: "#C15052" }
+  bloodtoof-red-1: { name: Bloodtoof Red 1, code: "20-151", barcode: "5011921276707", hex: "#561F18" }
+  bloodtoof-red-2: { name: Bloodtoof Red 2, code: "20-152", barcode: "5011921276714", hex: "#8F0222" }
+  bloodtoof-red-3: { name: Bloodtoof Red 3, code: "20-153", barcode: "5011921276721", hex: "#A9152F" }
+  bloodtoof-red-4: { name: Bloodtoof Red 4, code: "20-154", barcode: "5011921276738", hex: "#CF1628" }
+  bloodtoof-red-5: { name: Bloodtoof Red 5, code: "20-155", barcode: "5011921276745", hex: "#EB3E44" }
+  chotec-orange-1: { name: Chotec Orange 1, code: "20-171", barcode: "5011921276752", hex: "#8E1B14" }
+  chotec-orange-2: { name: Chotec Orange 2, code: "20-172", barcode: "5011921276769", hex: "#B43433" }
+  chotec-orange-3: { name: Chotec Orange 3, code: "20-173", barcode: "5011921276776", hex: "#DB4E3A" }
+  chotec-orange-4: { name: Chotec Orange 4, code: "20-174", barcode: "5011921276783", hex: "#EE6539" }
+  chotec-orange-5: { name: Chotec Orange 5, code: "20-175", barcode: "5011921276790", hex: "#F1823B" }
+  taunar-ochre-1: { name: "Ta'unar Ochre 1", code: "20-181", barcode: "5011921276806", hex: "#B7572F" }
+  taunar-ochre-2: { name: "Ta'unar Ochre 2", code: "20-182", barcode: "5011921276813", hex: "#CF7249" }
+  taunar-ochre-3: { name: "Ta'unar Ochre 3", code: "20-183", barcode: "5011921276820", hex: "#E2834B" }
+  taunar-ochre-4: { name: "Ta'unar Ochre 4", code: "20-184", barcode: "5011921276837", hex: "#E59C71" }
+  taunar-ochre-5: { name: "Ta'unar Ochre 5", code: "20-185", barcode: "5011921276844", hex: "#E6B072" }
+  hawkshroud-yellow-1: { name: Hawkshroud Yellow 1, code: "20-191", barcode: "5011921276851", hex: "#F2922C" }
+  hawkshroud-yellow-2: { name: Hawkshroud Yellow 2, code: "20-192", barcode: "5011921276868", hex: "#F5A222" }
+  hawkshroud-yellow-3: { name: Hawkshroud Yellow 3, code: "20-193", barcode: "5011921276875", hex: "#FABB14" }
+  hawkshroud-yellow-4: { name: Hawkshroud Yellow 4, code: "20-194", barcode: "5011921276882", hex: "#FFD205" }
+  hawkshroud-yellow-5: { name: Hawkshroud Yellow 5, code: "20-195", barcode: "5011921276899", hex: "#FCDD83" }
+  megaboss-yellow-1: { name: Megaboss Yellow 1, code: "20-201", barcode: "5011921276905", hex: "#F4AC1A" }
+  megaboss-yellow-2: { name: Megaboss Yellow 2, code: "20-202", barcode: "5011921276912", hex: "#F4CD2A" }
+  megaboss-yellow-3: { name: Megaboss Yellow 3, code: "20-203", barcode: "5011921276929", hex: "#FFE351" }
+  megaboss-yellow-4: { name: Megaboss Yellow 4, code: "20-204", barcode: "5011921276936", hex: "#F6E768" }
+  megaboss-yellow-5: { name: Megaboss Yellow 5, code: "20-205", barcode: "5011921276950", hex: "#FFF07B" }
+  plague-toad-venom-1: { name: Plague Toad Venom 1, code: "20-211", barcode: "5011921276967", hex: "#4D8732" }
+  plague-toad-venom-2: { name: Plague Toad Venom 2, code: "20-212", barcode: "5011921276981", hex: "#599938" }
+  plague-toad-venom-3: { name: Plague Toad Venom 3, code: "20-213", barcode: "5011921277001", hex: "#84BF3F" }
+  plague-toad-venom-4: { name: Plague Toad Venom 4, code: "20-214", barcode: "5011921277025", hex: "#9CC636" }
+  plague-toad-venom-5: { name: Plague Toad Venom 5, code: "20-215", barcode: "5011921277049", hex: "#CAD425" }
+  kruleboyz-green-1: { name: Kruleboyz Green 1, code: "20-221", barcode: "5011921277056", hex: "#4D7C38" }
+  kruleboyz-green-2: { name: Kruleboyz Green 2, code: "20-222", barcode: "5011921277070", hex: "#617E3E" }
+  kruleboyz-green-3: { name: Kruleboyz Green 3, code: "20-223", barcode: "5011921277094", hex: "#7B8143" }
+  kruleboyz-green-4: { name: Kruleboyz Green 4, code: "20-224", barcode: "5011921277100", hex: "#93975C" }
+  kruleboyz-green-5: { name: Kruleboyz Green 5, code: "20-225", barcode: "5011921277124", hex: "#AEAE6E" }
+  lustria-green-1: { name: Lustria Green 1, code: "20-251", barcode: "5011921277148", hex: "#014617" }
+  lustria-green-2: { name: Lustria Green 2, code: "20-252", barcode: "5011921277162", hex: "#06682B" }
+  lustria-green-3: { name: Lustria Green 3, code: "20-253", barcode: "5011921277186", hex: "#037834" }
+  lustria-green-4: { name: Lustria Green 4, code: "20-254", barcode: "5011921277193", hex: "#42AB46" }
+  lustria-green-5: { name: Lustria Green 5, code: "20-255", barcode: "5011921277216", hex: "#55B144" }
+  kasrkin-green-1: { name: Kasrkin Green 1, code: "20-261", barcode: "5011921277230", hex: "#011B1C" }
+  kasrkin-green-2: { name: Kasrkin Green 2, code: "20-262", barcode: "5011921277254", hex: "#234431" }
+  kasrkin-green-3: { name: Kasrkin Green 3, code: "20-263", barcode: "5011921277261", hex: "#42713D" }
+  kasrkin-green-4: { name: Kasrkin Green 4, code: "20-264", barcode: "5011921277285", hex: "#688D57" }
+  kasrkin-green-5: { name: Kasrkin Green 5, code: "20-265", barcode: "5011921277308", hex: "#87A87B" }
+  hierotek-green-1: { name: Hierotek Green 1, code: "20-271", barcode: "5011921277322", hex: "#00311C" }
+  hierotek-green-2: { name: Hierotek Green 2, code: "20-272", barcode: "5011921277339", hex: "#035531" }
+  hierotek-green-3: { name: Hierotek Green 3, code: "20-273", barcode: "5011921277353", hex: "#006930" }
+  hierotek-green-4: { name: Hierotek Green 4, code: "20-274", barcode: "5011921277377", hex: "#01884E" }
+  hierotek-green-5: { name: Hierotek Green 5, code: "20-275", barcode: "5011921277384", hex: "#27B382" }
+  green-morkshroom-1: { name: Green Morkshroom 1, code: "20-281", barcode: "5011921277407", hex: "#183231" }
+  green-morkshroom-2: { name: Green Morkshroom 2, code: "20-282", barcode: "5011921277421", hex: "#0B4D49" }
+  green-morkshroom-3: { name: Green Morkshroom 3, code: "20-283", barcode: "5011921277445", hex: "#086258" }
+  green-morkshroom-4: { name: Green Morkshroom 4, code: "20-284", barcode: "5011921277452", hex: "#107A6C" }
+  green-morkshroom-5: { name: Green Morkshroom 5, code: "20-285", barcode: "5011921277476", hex: "#21A784" }
+  seraphon-blue-1: { name: Seraphon Blue 1, code: "20-301", barcode: "5011921277490", hex: "#012E34" }
+  seraphon-blue-2: { name: Seraphon Blue 2, code: "20-302", barcode: "5011921277513", hex: "#004650" }
+  seraphon-blue-3: { name: Seraphon Blue 3, code: "20-303", barcode: "5011921277520", hex: "#006873" }
+  seraphon-blue-4: { name: Seraphon Blue 4, code: "20-304", barcode: "5011921277537", hex: "#018C91" }
+  seraphon-blue-5: { name: Seraphon Blue 5, code: "20-305", barcode: "5011921277544", hex: "#00B6B9" }
+  craventhrone-cloak-1: { name: Craventhrone Cloak 1, code: "20-311", barcode: "5011921277551", hex: "#0B232D" }
+  craventhrone-cloak-2: { name: Craventhrone Cloak 2, code: "20-312", barcode: "5011921277568", hex: "#16373E" }
+  craventhrone-cloak-3: { name: Craventhrone Cloak 3, code: "20-313", barcode: "5011921277582", hex: "#1A4857" }
+  craventhrone-cloak-4: { name: Craventhrone Cloak 4, code: "20-314", barcode: "5011921277605", hex: "#46707C" }
+  craventhrone-cloak-5: { name: Craventhrone Cloak 5, code: "20-315", barcode: "5011921277612", hex: "#5D8A8D" }
+  stormwolf-blue-1: { name: Stormwolf Blue 1, code: "20-331", barcode: "5011921277636", hex: "#263F55" }
+  stormwolf-blue-2: { name: Stormwolf Blue 2, code: "20-332", barcode: "5011921277643", hex: "#425566" }
+  stormwolf-blue-3: { name: Stormwolf Blue 3, code: "20-333", barcode: "5011921277667", hex: "#56697A" }
+  stormwolf-blue-4: { name: Stormwolf Blue 4, code: "20-334", barcode: "5011921277674", hex: "#7195A3" }
+  stormwolf-blue-5: { name: Stormwolf Blue 5, code: "20-335", barcode: "5011921277698", hex: "#8AAFB8" }
+  scinari-blue-1: { name: Scinari Blue 1, code: "20-341", barcode: "5011921278046", hex: "#014888" }
+  scinari-blue-2: { name: Scinari Blue 2, code: "20-342", barcode: "5011921278060", hex: "#005993" }
+  scinari-blue-3: { name: Scinari Blue 3, code: "20-343", barcode: "5011921278077", hex: "#006D98" }
+  scinari-blue-4: { name: Scinari Blue 4, code: "20-344", barcode: "5011921278084", hex: "#0088B8" }
+  scinari-blue-5: { name: Scinari Blue 5, code: "20-345", barcode: "5011921278091", hex: "#0099B8" }
+  blue-gorkshroom-1: { name: Blue Gorkshroom 1, code: "20-351", barcode: "5011921278107", hex: "#002456" }
+  blue-gorkshroom-2: { name: Blue Gorkshroom 2, code: "20-352", barcode: "5011921278114", hex: "#004586" }
+  blue-gorkshroom-3: { name: Blue Gorkshroom 3, code: "20-353", barcode: "5011921278121", hex: "#0058A0" }
+  blue-gorkshroom-4: { name: Blue Gorkshroom 4, code: "20-354", barcode: "5011921278138", hex: "#006EAD" }
+  blue-gorkshroom-5: { name: Blue Gorkshroom 5, code: "20-355", barcode: "5011921278145", hex: "#007CB0" }
+  ultramar-blue-1: { name: Ultramar Blue 1, code: "20-361", barcode: "5011921278152", hex: "#011A42" }
+  ultramar-blue-2: { name: Ultramar Blue 2, code: "20-362", barcode: "5011921278169", hex: "#163261" }
+  ultramar-blue-3: { name: Ultramar Blue 3, code: "20-363", barcode: "5011921278176", hex: "#1B5086" }
+  ultramar-blue-4: { name: Ultramar Blue 4, code: "20-364", barcode: "5011921278183", hex: "#476CA0" }
+  ultramar-blue-5: { name: Ultramar Blue 5, code: "20-365", barcode: "5011921278190", hex: "#729ECD" }
+  shalaxi-violet-1: { name: Shalaxi Violet 1, code: "20-371", barcode: "5011921278206", hex: "#150341" }
+  shalaxi-violet-2: { name: Shalaxi Violet 2, code: "20-372", barcode: "5011921278213", hex: "#273069" }
+  shalaxi-violet-3: { name: Shalaxi Violet 3, code: "20-373", barcode: "5011921278220", hex: "#355097" }
+  shalaxi-violet-4: { name: Shalaxi Violet 4, code: "20-374", barcode: "5011921278237", hex: "#6673B7" }
+  shalaxi-violet-5: { name: Shalaxi Violet 5, code: "20-375", barcode: "5011921278244", hex: "#808CC6" }
+  enrapturess-dusk-1: { name: Enrapturess Dusk 1, code: "20-381", barcode: "5011921278251", hex: "#1E1534" }
+  enrapturess-dusk-2: { name: Enrapturess Dusk 2, code: "20-382", barcode: "5011921278268", hex: "#3F3649" }
+  enrapturess-dusk-3: { name: Enrapturess Dusk 3, code: "20-383", barcode: "5011921278275", hex: "#544D5D" }
+  enrapturess-dusk-4: { name: Enrapturess Dusk 4, code: "20-384", barcode: "5011921278282", hex: "#6E6673" }
+  enrapturess-dusk-5: { name: Enrapturess Dusk 5, code: "20-385", barcode: "5011921278299", hex: "#817986" }
+  hive-fleet-purple-1: { name: Hive Fleet Purple 1, code: "20-391", barcode: "5011921278305", hex: "#1F1B3E" }
+  hive-fleet-purple-2: { name: Hive Fleet Purple 2, code: "20-392", barcode: "5011921278312", hex: "#3B2053" }
+  hive-fleet-purple-3: { name: Hive Fleet Purple 3, code: "20-393", barcode: "5011921278329", hex: "#675593" }
+  hive-fleet-purple-4: { name: Hive Fleet Purple 4, code: "20-394", barcode: "5011921278336", hex: "#856AAF" }
+  hive-fleet-purple-5: { name: Hive Fleet Purple 5, code: "20-395", barcode: "5011921278343", hex: "#8F82AD" }
+  magnus-the-red-1: { name: Magnus The Red 1, code: "20-401", barcode: "5011921278350", hex: "#39212F" }
+  magnus-the-red-2: { name: Magnus The Red 2, code: "20-402", barcode: "5011921278367", hex: "#49143E" }
+  magnus-the-red-3: { name: Magnus The Red 3, code: "20-403", barcode: "5011921278374", hex: "#720A3F" }
+  magnus-the-red-4: { name: Magnus The Red 4, code: "20-404", barcode: "5011921278381", hex: "#952259" }
+  magnus-the-red-5: { name: Magnus The Red 5, code: "20-405", barcode: "5011921278398", hex: "#A64676" }
+  eye-of-terror-1: { name: Eye Of Terror 1, code: "20-411", barcode: "5011921278404", hex: "#900232" }
+  eye-of-terror-2: { name: Eye Of Terror 2, code: "20-412", barcode: "5011921278411", hex: "#B90D49" }
+  eye-of-terror-3: { name: Eye Of Terror 3, code: "20-413", barcode: "5011921278428", hex: "#BD1261" }
+  eye-of-terror-4: { name: Eye Of Terror 4, code: "20-414", barcode: "5011921278435", hex: "#CD477C" }
+  eye-of-terror-5: { name: Eye Of Terror 5, code: "20-415", barcode: "5011921278442", hex: "#D76998" }
+  blending-medium: { name: Blending Medium, type: medium }
+  shading-medium: { name: Shading Medium, type: medium }
