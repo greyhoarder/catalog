@@ -1,0 +1,27 @@
+# Sold from 2007 to 2012, replaced by Base. Names: the manufacturer's colour
+# chart of 2007. Colors: those of the successor in the manufacturer's 2012
+# conversion chart, as listed in base.yaml and layer.yaml. Codes: a table of
+# the Oldhammer forum.
+name: Foundation
+brand: Citadel
+type: opaque
+discontinued: true
+paints:
+  adeptus-battlegrey: { name: Adeptus Battlegrey, code: "68-10", hex: "#4C565F" }
+  astronomican-grey: { name: Astronomican Grey, code: "68-11", hex: "#9CABB2" }
+  calthan-brown: { name: Calthan Brown, code: "68-16", hex: "#532E1E" }
+  charadon-granite: { name: Charadon Granite, code: "68-15", hex: "#555650" }
+  dheneb-stone: { name: Dheneb Stone, code: "68-18", hex: "#A3928A" }
+  fenris-grey: { name: Fenris Grey, code: "68-09", hex: "#465572" }
+  gretchin-green: { name: Gretchin Green, code: "68-14", hex: "#54523B" }
+  hormagaunt-purple: { name: Hormagaunt Purple, code: "68-05", hex: "#585067" }
+  iyanden-darksun: { name: Iyanden Darksun, code: "68-04", hex: "#DE8F30" }
+  khemri-brown: { name: Khemri Brown, code: "68-17", hex: "#756858" }
+  knarloc-green: { name: Knarloc Green, code: "68-13", hex: "#556B54" }
+  macharius-solar-orange: { name: Macharius Solar Orange, code: "68-02", hex: "#C36A3E" }
+  mechrite-red: { name: Mechrite Red, code: "68-01", hex: "#831B1C" }
+  mordian-blue: { name: Mordian Blue, code: "68-07", hex: "#2D437C" }
+  necron-abyss: { name: Necron Abyss, code: "68-08", hex: "#2A3D5B" }
+  orkhide-shade: { name: Orkhide Shade, code: "68-12", hex: "#2E4241" }
+  tallarn-flesh: { name: Tallarn Flesh, code: "68-06", hex: "#CA8F71" }
+  tausept-ochre: { name: Tausept Ochre, code: "68-03", hex: "#9E722B" }

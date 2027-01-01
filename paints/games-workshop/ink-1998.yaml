@@ -1,0 +1,21 @@
+# Replaced by the washes in 2008. Names and colors: the manufacturer's colour
+# chart of 2007; Green, Orange and Sky Blue Ink, gone by then, that of 1998.
+# Codes: Collector-Info.
+name: Ink (1998–2008)
+brand: Citadel
+type: ink
+discontinued: true
+paints:
+  black-ink: { name: Black Ink, code: "61-75", hex: "#13161B" }
+  blue-ink: { name: Blue Ink, code: "61-71", hex: "#0D51CB" }
+  brown-ink: { name: Brown Ink, code: "61-68", hex: "#816B37" }
+  chestnut-ink: { name: Chestnut Ink, code: "61-69", hex: "#6B3125" }
+  dark-green-ink: { name: Dark Green Ink, code: "61-74", hex: "#267C36" }
+  flesh-wash: { name: Flesh Wash, code: "61-76", type: wash, hex: "#853F2A" }
+  green-ink: { name: Green Ink, code: "47361", hex: "#E2EA1A" }
+  magenta-ink: { name: Magenta Ink, code: "61-65", hex: "#E16989" }
+  orange-ink: { name: Orange Ink, code: "47354", hex: "#FAAE31" }
+  purple-ink: { name: Purple Ink, code: "61-70", hex: "#5F4291" }
+  red-ink: { name: Red Ink, code: "61-64", hex: "#ED5436" }
+  sky-blue-ink: { name: Sky Blue Ink, code: "47360", hex: "#95D1F0" }
+  yellow-ink: { name: Yellow Ink, code: "61-67", hex: "#FEFE2F" }

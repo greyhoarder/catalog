@@ -1,0 +1,82 @@
+# The range before the 2012 paints, in screw-top and flip-top pots of 12 ml.
+# Names: the manufacturer's colour charts of 1998, 2007 and 2008. Colors:
+# those of the successor in the manufacturer's 2012 conversion chart, as
+# listed in base.yaml and layer.yaml. Paints without a successor, and five
+# whose successor looks clearly different (Ice Blue, Liche Purple, Shadow
+# Grey, Tin Bitz, Warlock Purple), are sampled from the 2007 chart, those
+# gone by 2007 from the 1998 chart. Codes: Collector-Info; five digits for
+# paints gone before the 61 codes. Smelly Primer is only listed there.
+name: Colour (1998–2012)
+brand: Citadel
+type: opaque
+discontinued: true
+paints:
+  bad-moon-yellow: { name: Bad Moon Yellow, code: "61-11", hex: "#FEFE33" }
+  beaten-copper: { name: Beaten Copper, code: "47347", type: metallic, hex: "#9C6749" }
+  bestial-brown: { name: Bestial Brown, code: "61-13", hex: "#532E1E" }
+  bilious-green: { name: Bilious Green, code: "47329", hex: "#F8F50A" }
+  blazing-orange: { name: Blazing Orange, code: "61-07", hex: "#F46E39" }
+  bleached-bone: { name: Bleached Bone, code: "61-17", hex: "#BFAB88" }
+  blood-red: { name: Blood Red, code: "61-06", hex: "#C12529" }
+  boltgun-metal: { name: Boltgun Metal, code: "61-57", type: metallic, hex: "#A6A2A1" }
+  brazen-brass: { name: Brazen Brass, code: "61-61", type: metallic, hex: "#A98D35" }
+  bronzed-flesh: { name: Bronzed Flesh, code: "61-22", hex: "#FCAA44" }
+  bubonic-brown: { name: Bubonic Brown, code: "61-15", hex: "#AE7929" }
+  burnished-gold: { name: Burnished Gold, code: "61-62", type: metallic, hex: "#E3BA86" }
+  camo-green: { name: Camo Green, code: "61-44", hex: "#707138" }
+  catachan-green: { name: Catachan Green, code: "61-84", hex: "#3A4235" }
+  chainmail: { name: Chainmail, code: "61-56", type: metallic, hex: "#BCBBB7" }
+  chaos-black: { name: Chaos Black, code: "61-51", hex: "#111111" }
+  codex-grey: { name: Codex Grey, code: "61-52", hex: "#717574" }
+  dark-angels-green: { name: Dark Angels Green, code: "61-38", hex: "#2E4241" }
+  dark-flesh: { name: Dark Flesh, code: "61-18", hex: "#5F2519" }
+  desert-yellow: { name: Desert Yellow, code: "61-83", hex: "#BB9662" }
+  dwarf-bronze: { name: Dwarf Bronze, code: "61-60", type: metallic, hex: "#C39B7E" }
+  dwarf-flesh: { name: Dwarf Flesh, code: "61-21", hex: "#C77859" }
+  elf-flesh: { name: Elf Flesh, code: "61-23", hex: "#E6A98C" }
+  enchanted-blue: { name: Enchanted Blue, code: "61-34", hex: "#13598D" }
+  fiery-orange: { name: Fiery Orange, code: "61-08", hex: "#FD7F38" }
+  fortress-grey: { name: Fortress Grey, code: "61-53", hex: "#93979A" }
+  ghostly-grey: { name: Ghostly Grey, code: "47338", hex: "#EEEDF2" }
+  gloss-varnish: { name: Gloss Varnish, code: "61-85", type: varnish }
+  goblin-green: { name: Goblin Green, code: "61-42", hex: "#42713D" }
+  golden-yellow: { name: Golden Yellow, code: "61-09", hex: "#F8C02F" }
+  graveyard-earth: { name: Graveyard Earth, code: "61-81", hex: "#684F3B" }
+  hawk-turquoise: { name: Hawk Turquoise, code: "61-37", hex: "#006873" }
+  ice-blue: { name: Ice Blue, code: "61-36", hex: "#99E2F9" }
+  imperial-purple: { name: Imperial Purple, code: "47314", hex: "#23144A" }
+  jade-green: { name: Jade Green, code: "47334", hex: "#16C47E" }
+  kommando-khaki: { name: Kommando Khaki, code: "61-82", hex: "#9A8C72" }
+  leprous-brown: { name: Leprous Brown, code: "47308", hex: "#F8C826" }
+  liche-purple: { name: Liche Purple, code: "61-27", hex: "#2433A5" }
+  lightning-blue: { name: Lightning Blue, code: "47323", hex: "#91AADB" }
+  matt-varnish: { name: Matt Varnish, type: varnish }
+  midnight-blue: { name: Midnight Blue, code: "61-30", hex: "#1B2C5F" }
+  mithril-silver: { name: Mithril Silver, code: "61-55", type: metallic, hex: "#D8D8DA" }
+  nauseating-blue: { name: Nauseating Blue, code: "47313", hex: "#4A205E" }
+  pallid-flesh: { name: Pallid Flesh, code: "47312", hex: "#F9E6C8" }
+  red-gore: { name: Red Gore, code: "61-05", hex: "#A4183D" }
+  regal-blue: { name: Regal Blue, code: "61-32", hex: "#2A3D5B" }
+  rotting-flesh: { name: Rotting Flesh, code: "61-43", hex: "#879476" }
+  scab-red: { name: Scab Red, code: "61-04", hex: "#68262A" }
+  scaly-green: { name: Scaly Green, code: "61-45", hex: "#206F5E" }
+  scorched-brown: { name: Scorched Brown, code: "61-12", hex: "#362C2A" }
+  scorpion-green: { name: Scorpion Green, code: "61-40", hex: "#599938" }
+  shadow-grey: { name: Shadow Grey, code: "61-48", hex: "#1D5EA0" }
+  shining-gold: { name: Shining Gold, code: "61-63", type: metallic, hex: "#D69E76" }
+  skull-white: { name: Skull White, code: "61-54", hex: "#FFFFFF" }
+  smelly-primer: { name: Smelly Primer, code: "47366", type: primer }
+  snakebite-leather: { name: Snakebite Leather, code: "61-14", hex: "#9E722B" }
+  snot-green: { name: Snot Green, code: "61-39", hex: "#006930" }
+  space-wolves-grey: { name: Space Wolves Grey, code: "61-49", hex: "#7CA4BE" }
+  storm-blue: { name: Storm Blue, code: "47319", hex: "#2A143F" }
+  sunburst-yellow: { name: Sunburst Yellow, code: "61-10", hex: "#FBB12E" }
+  tanned-flesh: { name: Tanned Flesh, code: "61-79", hex: "#C36C31" }
+  tentacle-pink: { name: Tentacle Pink, code: "61-29", hex: "#F3ABDE" }
+  terracotta: { name: Terracotta, code: "61-80", hex: "#853C28" }
+  tin-bitz: { name: Tin Bitz, code: "61-58", type: metallic, hex: "#554335" }
+  ultramarines-blue: { name: Ultramarines Blue, code: "61-33", hex: "#1B5086" }
+  vermin-brown: { name: Vermin Brown, code: "61-19", hex: "#A15428" }
+  vile-green: { name: Vile Green, code: "47335", hex: "#59D196" }
+  vomit-brown: { name: Vomit Brown, code: "61-16", hex: "#E69448" }
+  warlock-purple: { name: Warlock Purple, code: "61-28", hex: "#B446A1" }

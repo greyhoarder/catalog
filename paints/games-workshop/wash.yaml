@@ -1,0 +1,17 @@
+# Sold from 2008 to 2012, replaced by Shade. Names: the manufacturer's colour
+# chart of 2008. Colors: those of the successor in the manufacturer's 2012
+# conversion chart, as listed in shade.yaml. Codes: a retailer's product
+# pages.
+name: Wash
+brand: Citadel
+type: wash
+discontinued: true
+paints:
+  asurmen-blue: { name: Asurmen Blue, code: "68-20", hex: "#41545B" }
+  baal-red: { name: Baal Red, code: "68-19", hex: "#884355" }
+  badab-black: { name: Badab Black, code: "68-22", hex: "#5E554E" }
+  devlan-mud: { name: Devlan Mud, code: "68-25", hex: "#734F38" }
+  gryphonne-sepia: { name: Gryphonne Sepia, code: "68-23", hex: "#C58748" }
+  leviathan-purple: { name: Leviathan Purple, code: "68-26", hex: "#7A4D8D" }
+  ogryn-flesh: { name: Ogryn Flesh, code: "68-24", hex: "#A66645" }
+  thraka-green: { name: Thraka Green, code: "68-21", hex: "#48984E" }
